@@ -1,6 +1,6 @@
 # Solana Ecosystem Report
 
-> Generated 2026-11-29T03:24:31Z - heliostat 0.1.0 - 6/8 sources ok - refreshes every 15 min
+> Generated 2026-11-29T12:16:40Z - heliostat 0.1.0 - 6/8 sources ok - refreshes every 15 min
 
 ## Anomalies
 
@@ -8,24 +8,24 @@
 
 **Recently seen**
 
-- 2026-11-28T01:39Z data source 'solana_com' failed this run
 - 2026-11-28T09:25Z data source 'solana_com' failed this run
 - 2026-11-28T17:41Z data source 'solana_com' failed this run
 - 2026-11-28T22:56Z data source 'solana_com' failed this run
 - 2026-11-29T03:24Z data source 'solana_com' failed this run
+- 2026-11-29T12:16Z data source 'solana_com' failed this run
 
 ## Network
 
 | Metric | Value |
 |---|---|
 | Health | healthy |
-| True TPS (non-vote) | 1,358 |
-| Total TPS (incl. votes) | 1,358 |
-| Peak true TPS (30 min) | 1,800 |
+| True TPS (non-vote) | 1,195 |
+| Total TPS (incl. votes) | 1,195 |
+| Peak true TPS (30 min) | 1,473 |
 | Mean slot time | 0.213 s |
-| Slot | 475,204,966 |
-| Block height | 453,217,340 |
-| Epoch | 1100 - 1.15% complete, ~25.3 h remaining |
+| Slot | 475,354,828 |
+| Block height | 453,367,158 |
+| Epoch | 1100 - 35.84% complete, ~16.4 h remaining |
 
 ## Validators
 
@@ -38,7 +38,7 @@
 | Nakamoto coefficient | 18 |
 | Top-10 stake share | 24.9% |
 | Top-20 stake share | 36.1% |
-| Client stake split | agave 99.3% / firedancer 0.7% |
+| Client stake split | agave 99.2% / firedancer 0.7% / unknown 0.1% |
 | Stake-weighted commission | 26.20% |
 
 **Top validators by stake**
@@ -60,30 +60,30 @@
 
 | Metric | Value |
 |---|---|
-| SOL price | $70.49 (-1.6% 24h, +0.3% 7d) |
-| Price sources | cross-checked, 0.068% apart |
-| Market cap | $41.76B |
-| TVL | $4.55B (-0.8% 24h) |
-| Stablecoin supply | $12.94B |
-| DEX volume (24h) | $1.01B |
-| REV (24h) | $369.5K (network fees $291.3K + Jito tips $78.2K) |
-| App fees (24h) | $5.45M |
+| SOL price | $70.45 (-0.7% 24h, -0.1% 7d) |
+| Price sources | cross-checked, 0.056% apart |
+| Market cap | $41.74B |
+| TVL | $4.52B (-2.1% 24h) |
+| Stablecoin supply | $12.71B |
+| DEX volume (24h) | $869.50M |
+| REV (24h) | $372.5K (network fees $291.3K + Jito tips $81.2K) |
+| App fees (24h) | $5.51M |
 | Median fee (user txs) | – lamports |
-| Circulating supply | 592,485,760 SOL |
+| Circulating supply | 592,485,514 SOL |
 
 ## Ecosystem Growth
 
 | Metric | Value |
 |---|---|
-| Tokenized assets (RWA) on Solana | $528.22M across 11 protocols |
+| Tokenized assets (RWA) on Solana | $528.34M across 11 protocols |
 | Daily active addresses | available via optional DUNE_API_KEY |
 
 **Largest tokenized-asset protocols**
 
-- OnRe: $292.44M
-- Huma: $226.57M
-- International Stable Currency: $2.41M
-- Mansory: $2.28M
+- OnRe: $292.62M
+- Huma: $226.56M
+- International Stable Currency: $2.37M
+- Mansory: $2.27M
 - Exceed Finance exUSDC: $1.89M
 
 ## News & Upgrades
@@ -117,13 +117,13 @@
 
 | Source | Status | Fetched |
 |---|---|---|
-| network | ok | 2026-11-29T03:24:21Z |
-| validators | ok | 2026-11-29T03:24:30Z |
-| supply | ok | 2026-11-29T03:24:31Z |
-| defillama | ok | 2026-11-29T03:24:21Z |
-| price | ok | 2026-11-29T03:24:19Z |
-| news | ok | 2026-11-29T03:24:24Z |
-| solana_com | failed: HTTP 429 (https://solana.com/data) | 2026-11-29T03:24:23Z |
-| dune | off (optional) | 2026-11-29T03:24:18Z |
+| network | ok | 2026-11-29T12:16:30Z |
+| validators | ok | 2026-11-29T12:16:39Z |
+| supply | ok | 2026-11-29T12:16:40Z |
+| defillama | ok | 2026-11-29T12:16:30Z |
+| price | ok | 2026-11-29T12:16:28Z |
+| news | ok | 2026-11-29T12:16:34Z |
+| solana_com | failed: HTTP 429 (https://solana.com/data) | 2026-11-29T12:16:32Z |
+| dune | off (optional) | 2026-11-29T12:16:28Z |
 
 _On-chain data served by `https://api.mainnet-beta.solana.com`._

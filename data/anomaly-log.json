@@ -1,12 +1,5 @@
 [
  {
-  "seen_at": "2026-11-16T06:18:44Z",
-  "kind": "rule",
-  "severity": "warning",
-  "metric": "sources.solana_com",
-  "message": "data source 'solana_com' failed this run"
- },
- {
   "seen_at": "2026-11-16T16:11:17Z",
   "kind": "rule",
   "severity": "warning",
@@ -369,6 +362,23 @@
  },
  {
   "seen_at": "2026-11-30T02:13:30Z",
+  "kind": "rule",
+  "severity": "warning",
+  "metric": "sources.solana_com",
+  "message": "data source 'solana_com' failed this run"
+ },
+ {
+  "seen_at": "2026-11-30T11:33:26Z",
+  "kind": "statistical",
+  "severity": "alert",
+  "metric": "validators.delinquent_stake_pct",
+  "message": "delinquent stake is 31.8 standard deviations above its recent mean (0.48 vs 0.0357143)",
+  "value": 0.48,
+  "baseline_mean": 0.0357,
+  "z_score": 31.76
+ },
+ {
+  "seen_at": "2026-11-30T11:33:26Z",
   "kind": "rule",
   "severity": "warning",
   "metric": "sources.solana_com",

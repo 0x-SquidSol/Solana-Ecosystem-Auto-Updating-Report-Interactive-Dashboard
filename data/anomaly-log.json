@@ -1,26 +1,5 @@
 [
  {
-  "seen_at": "2026-11-19T19:14:21Z",
-  "kind": "rule",
-  "severity": "warning",
-  "metric": "sources.solana_com",
-  "message": "data source 'solana_com' failed this run"
- },
- {
-  "seen_at": "2026-11-20T01:15:54Z",
-  "kind": "rule",
-  "severity": "warning",
-  "metric": "sources.solana_com",
-  "message": "data source 'solana_com' failed this run"
- },
- {
-  "seen_at": "2026-11-20T08:44:34Z",
-  "kind": "rule",
-  "severity": "warning",
-  "metric": "sources.solana_com",
-  "message": "data source 'solana_com' failed this run"
- },
- {
   "seen_at": "2026-11-20T17:18:24Z",
   "kind": "rule",
   "severity": "warning",
@@ -357,6 +336,33 @@
  },
  {
   "seen_at": "2026-12-03T16:18:47Z",
+  "kind": "rule",
+  "severity": "warning",
+  "metric": "sources.solana_com",
+  "message": "data source 'solana_com' failed this run"
+ },
+ {
+  "seen_at": "2026-12-04T08:57:38Z",
+  "kind": "statistical",
+  "severity": "warning",
+  "metric": "defillama.tvl_usd",
+  "message": "TVL is 2.6 standard deviations below its recent mean (4.39B vs 4.58B)",
+  "value": 4389013001.0,
+  "baseline_mean": 4584536492.8125,
+  "z_score": -2.63
+ },
+ {
+  "seen_at": "2026-12-04T08:57:38Z",
+  "kind": "statistical",
+  "severity": "alert",
+  "metric": "price.price_usd",
+  "message": "SOL price is 4.1 standard deviations below its recent mean (66.68 vs 71.3556)",
+  "value": 66.68,
+  "baseline_mean": 71.3556,
+  "z_score": -4.08
+ },
+ {
+  "seen_at": "2026-12-04T08:57:38Z",
   "kind": "rule",
   "severity": "warning",
   "metric": "sources.solana_com",

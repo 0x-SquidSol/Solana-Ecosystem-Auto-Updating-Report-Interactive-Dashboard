@@ -1,47 +1,48 @@
 # Solana Ecosystem Report
 
-> Generated 2026-12-04T17:40:46Z - heliostat 0.1.0 - 6/8 sources ok - refreshes every 15 min
+> Generated 2026-12-05T00:10:18Z - heliostat 0.1.0 - 6/8 sources ok - refreshes every 15 min
 
 ## Anomalies
 
-- 🟡 **WARNING**: TVL is 3.1 standard deviations below its recent mean (4.31B vs 4.57B)
-- 🔴 **ALERT**: SOL price is 4.4 standard deviations below its recent mean (64.08 vs 71.0806)
+- 🔴 **ALERT**: true TPS is 4.7 standard deviations above its recent mean (3,486 vs 1,705)
+- 🔴 **ALERT**: TVL is 4.2 standard deviations below its recent mean (4.09B vs 4.54B)
+- 🔴 **ALERT**: SOL price is 5.8 standard deviations below its recent mean (56.75 vs 70.438)
 - 🟡 **WARNING**: data source 'solana_com' failed this run
 
 **Recently seen**
 
-- 2026-12-04T08:57Z SOL price is 4.1 standard deviations below its recent mean (66.68 vs 71.3556)
-- 2026-12-04T08:57Z data source 'solana_com' failed this run
-- 2026-12-04T17:40Z TVL is 3.1 standard deviations below its recent mean (4.31B vs 4.57B)
-- 2026-12-04T17:40Z SOL price is 4.4 standard deviations below its recent mean (64.08 vs 71.0806)
 - 2026-12-04T17:40Z data source 'solana_com' failed this run
+- 2026-12-05T00:10Z true TPS is 4.7 standard deviations above its recent mean (3,486 vs 1,705)
+- 2026-12-05T00:10Z TVL is 4.2 standard deviations below its recent mean (4.09B vs 4.54B)
+- 2026-12-05T00:10Z SOL price is 5.8 standard deviations below its recent mean (56.75 vs 70.438)
+- 2026-12-05T00:10Z data source 'solana_com' failed this run
 
 ## Network
 
 | Metric | Value |
 |---|---|
 | Health | healthy |
-| True TPS (non-vote) | 2,173 |
-| Total TPS (incl. votes) | 2,173 |
-| Peak true TPS (30 min) | 2,991 |
+| True TPS (non-vote) | 3,486 |
+| Total TPS (incl. votes) | 3,486 |
+| Peak true TPS (30 min) | 4,287 |
 | Mean slot time | 0.214 s |
-| Slot | 477,461,175 |
-| Block height | 455,471,715 |
-| Epoch | 1105 - 23.42% complete, ~19.7 h remaining |
+| Slot | 477,569,942 |
+| Block height | 455,580,276 |
+| Epoch | 1105 - 48.60% complete, ~13.2 h remaining |
 
 ## Validators
 
 | Metric | Value |
 |---|---|
-| Active validators | 638 |
-| Delinquent | 35 (0.06% of stake) |
+| Active validators | 639 |
+| Delinquent | 34 (0.07% of stake) |
 | Consensus stall buffer | 0.2% of the 33.3% halt threshold consumed |
 | Total stake | 420,381,217 SOL |
 | Nakamoto coefficient | 18 |
 | Top-10 stake share | 24.7% |
 | Top-20 stake share | 35.8% |
-| Client stake split | agave 99.3% / firedancer 0.7% |
-| Stake-weighted commission | 26.34% |
+| Client stake split | agave 98.7% / firedancer 1.3% |
+| Stake-weighted commission | 26.35% |
 
 **Top validators by stake**
 
@@ -62,31 +63,31 @@
 
 | Metric | Value |
 |---|---|
-| SOL price | $64.08 (-5.8% 24h, -10.8% 7d) |
-| Price sources | cross-checked, 0.229% apart |
-| Market cap | $38.00B |
-| TVL | $4.31B (-6.7% 24h) |
-| Stablecoin supply | $12.18B |
+| SOL price | $56.75 (-17.7% 24h, -19.4% 7d) |
+| Price sources | cross-checked, 0.276% apart |
+| Market cap | $33.65B |
+| TVL | $4.09B (-11.4% 24h) |
+| Stablecoin supply | $12.07B |
 | DEX volume (24h) | $2.53B |
-| REV (24h) | $549.9K (network fees $441.0K + Jito tips $108.9K) |
+| REV (24h) | $546.8K (network fees $441.0K + Jito tips $105.8K) |
 | App fees (24h) | $10.72M |
 | Median fee (user txs) | – lamports |
-| Circulating supply | 593,002,392 SOL |
+| Circulating supply | 593,002,553 SOL |
 
 ## Ecosystem Growth
 
 | Metric | Value |
 |---|---|
-| Tokenized assets (RWA) on Solana | $274.11M across 10 protocols |
+| Tokenized assets (RWA) on Solana | $247.15M across 10 protocols |
 | Daily active addresses | available via optional DUNE_API_KEY |
 
 **Largest tokenized-asset protocols**
 
-- Huma: $265.07M
+- Huma: $238.20M
 - International Stable Currency: $2.41M
-- Mansory: $2.21M
+- Mansory: $2.11M
 - Exceed Finance exUSDC: $1.89M
-- Byzanlink RWA Markets: $961.7K
+- Byzanlink RWA Markets: $961.8K
 
 ## News & Upgrades
 
@@ -119,13 +120,13 @@
 
 | Source | Status | Fetched |
 |---|---|---|
-| network | ok | 2026-12-04T17:40:36Z |
-| validators | ok | 2026-12-04T17:40:46Z |
-| supply | ok | 2026-12-04T17:40:46Z |
-| defillama | ok | 2026-12-04T17:40:36Z |
-| price | ok | 2026-12-04T17:40:35Z |
-| news | ok | 2026-12-04T17:40:40Z |
-| solana_com | failed: HTTP 429 (https://solana.com/data) | 2026-12-04T17:40:38Z |
-| dune | off (optional) | 2026-12-04T17:40:34Z |
+| network | ok | 2026-12-05T00:10:06Z |
+| validators | ok | 2026-12-05T00:10:17Z |
+| supply | ok | 2026-12-05T00:10:18Z |
+| defillama | ok | 2026-12-05T00:10:06Z |
+| price | ok | 2026-12-05T00:10:04Z |
+| news | ok | 2026-12-05T00:10:10Z |
+| solana_com | failed: HTTP 429 (https://solana.com/data) | 2026-12-05T00:10:08Z |
+| dune | off (optional) | 2026-12-05T00:10:04Z |
 
 _On-chain data served by `https://api.mainnet-beta.solana.com`._

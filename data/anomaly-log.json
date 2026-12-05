@@ -1,32 +1,5 @@
 [
  {
-  "seen_at": "2026-11-21T03:57:37Z",
-  "kind": "statistical",
-  "severity": "warning",
-  "metric": "defillama.tvl_usd",
-  "message": "TVL is 2.6 standard deviations below its recent mean (4.54B vs 4.71B)",
-  "value": 4540177932.0,
-  "baseline_mean": 4711924086.28,
-  "z_score": -2.59
- },
- {
-  "seen_at": "2026-11-21T03:57:37Z",
-  "kind": "statistical",
-  "severity": "warning",
-  "metric": "price.price_usd",
-  "message": "SOL price is 3.1 standard deviations below its recent mean (66.03 vs 72.3412)",
-  "value": 66.03,
-  "baseline_mean": 72.3412,
-  "z_score": -3.14
- },
- {
-  "seen_at": "2026-11-21T03:57:37Z",
-  "kind": "rule",
-  "severity": "warning",
-  "metric": "sources.solana_com",
-  "message": "data source 'solana_com' failed this run"
- },
- {
   "seen_at": "2026-11-21T12:00:11Z",
   "kind": "statistical",
   "severity": "warning",
@@ -413,6 +386,33 @@
  },
  {
   "seen_at": "2026-12-05T00:10:18Z",
+  "kind": "rule",
+  "severity": "warning",
+  "metric": "sources.solana_com",
+  "message": "data source 'solana_com' failed this run"
+ },
+ {
+  "seen_at": "2026-12-05T07:35:44Z",
+  "kind": "statistical",
+  "severity": "warning",
+  "metric": "defillama.tvl_usd",
+  "message": "TVL is 3.5 standard deviations below its recent mean (3.98B vs 4.51B)",
+  "value": 3979702302.0,
+  "baseline_mean": 4514250250.5625,
+  "z_score": -3.49
+ },
+ {
+  "seen_at": "2026-12-05T07:35:44Z",
+  "kind": "statistical",
+  "severity": "warning",
+  "metric": "price.price_usd",
+  "message": "SOL price is 2.8 standard deviations below its recent mean (57.89 vs 69.5825)",
+  "value": 57.89,
+  "baseline_mean": 69.5825,
+  "z_score": -2.84
+ },
+ {
+  "seen_at": "2026-12-05T07:35:44Z",
   "kind": "rule",
   "severity": "warning",
   "metric": "sources.solana_com",

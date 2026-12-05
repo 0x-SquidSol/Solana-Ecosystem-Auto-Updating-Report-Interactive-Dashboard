@@ -1,34 +1,33 @@
 # Solana Ecosystem Report
 
-> Generated 2026-12-05T00:10:18Z - heliostat 0.1.0 - 6/8 sources ok - refreshes every 15 min
+> Generated 2026-12-05T07:35:44Z - heliostat 0.1.0 - 6/8 sources ok - refreshes every 15 min
 
 ## Anomalies
 
-- 🔴 **ALERT**: true TPS is 4.7 standard deviations above its recent mean (3,486 vs 1,705)
-- 🔴 **ALERT**: TVL is 4.2 standard deviations below its recent mean (4.09B vs 4.54B)
-- 🔴 **ALERT**: SOL price is 5.8 standard deviations below its recent mean (56.75 vs 70.438)
+- 🟡 **WARNING**: TVL is 3.5 standard deviations below its recent mean (3.98B vs 4.51B)
+- 🟡 **WARNING**: SOL price is 2.8 standard deviations below its recent mean (57.89 vs 69.5825)
 - 🟡 **WARNING**: data source 'solana_com' failed this run
 
 **Recently seen**
 
-- 2026-12-04T17:40Z data source 'solana_com' failed this run
-- 2026-12-05T00:10Z true TPS is 4.7 standard deviations above its recent mean (3,486 vs 1,705)
-- 2026-12-05T00:10Z TVL is 4.2 standard deviations below its recent mean (4.09B vs 4.54B)
 - 2026-12-05T00:10Z SOL price is 5.8 standard deviations below its recent mean (56.75 vs 70.438)
 - 2026-12-05T00:10Z data source 'solana_com' failed this run
+- 2026-12-05T07:35Z TVL is 3.5 standard deviations below its recent mean (3.98B vs 4.51B)
+- 2026-12-05T07:35Z SOL price is 2.8 standard deviations below its recent mean (57.89 vs 69.5825)
+- 2026-12-05T07:35Z data source 'solana_com' failed this run
 
 ## Network
 
 | Metric | Value |
 |---|---|
 | Health | healthy |
-| True TPS (non-vote) | 3,486 |
-| Total TPS (incl. votes) | 3,486 |
-| Peak true TPS (30 min) | 4,287 |
+| True TPS (non-vote) | 1,868 |
+| Total TPS (incl. votes) | 1,868 |
+| Peak true TPS (30 min) | 2,345 |
 | Mean slot time | 0.214 s |
-| Slot | 477,569,942 |
-| Block height | 455,580,276 |
-| Epoch | 1105 - 48.60% complete, ~13.2 h remaining |
+| Slot | 477,694,836 |
+| Block height | 455,705,043 |
+| Epoch | 1105 - 77.51% complete, ~5.8 h remaining |
 
 ## Validators
 
@@ -63,29 +62,29 @@
 
 | Metric | Value |
 |---|---|
-| SOL price | $56.75 (-17.7% 24h, -19.4% 7d) |
-| Price sources | cross-checked, 0.276% apart |
-| Market cap | $33.65B |
-| TVL | $4.09B (-11.4% 24h) |
-| Stablecoin supply | $12.07B |
-| DEX volume (24h) | $2.53B |
-| REV (24h) | $546.8K (network fees $441.0K + Jito tips $105.8K) |
-| App fees (24h) | $10.72M |
+| SOL price | $57.89 (-14.7% 24h, -19.1% 7d) |
+| Price sources | cross-checked, 0.134% apart |
+| Market cap | $34.33B |
+| TVL | $3.98B (-10.5% 24h) |
+| Stablecoin supply | $12.14B |
+| DEX volume (24h) | $2.38B |
+| REV (24h) | $615.0K (network fees $387.2K + Jito tips $227.8K) |
+| App fees (24h) | $8.72M |
 | Median fee (user txs) | – lamports |
-| Circulating supply | 593,002,553 SOL |
+| Circulating supply | 593,002,393 SOL |
 
 ## Ecosystem Growth
 
 | Metric | Value |
 |---|---|
-| Tokenized assets (RWA) on Solana | $247.15M across 10 protocols |
+| Tokenized assets (RWA) on Solana | $246.96M across 10 protocols |
 | Daily active addresses | available via optional DUNE_API_KEY |
 
 **Largest tokenized-asset protocols**
 
-- Huma: $238.20M
-- International Stable Currency: $2.41M
-- Mansory: $2.11M
+- Huma: $238.04M
+- International Stable Currency: $2.40M
+- Mansory: $2.10M
 - Exceed Finance exUSDC: $1.89M
 - Byzanlink RWA Markets: $961.8K
 
@@ -120,13 +119,13 @@
 
 | Source | Status | Fetched |
 |---|---|---|
-| network | ok | 2026-12-05T00:10:06Z |
-| validators | ok | 2026-12-05T00:10:17Z |
-| supply | ok | 2026-12-05T00:10:18Z |
-| defillama | ok | 2026-12-05T00:10:06Z |
-| price | ok | 2026-12-05T00:10:04Z |
-| news | ok | 2026-12-05T00:10:10Z |
-| solana_com | failed: HTTP 429 (https://solana.com/data) | 2026-12-05T00:10:08Z |
-| dune | off (optional) | 2026-12-05T00:10:04Z |
+| network | ok | 2026-12-05T07:35:35Z |
+| validators | ok | 2026-12-05T07:35:43Z |
+| supply | ok | 2026-12-05T07:35:44Z |
+| defillama | ok | 2026-12-05T07:35:35Z |
+| price | ok | 2026-12-05T07:35:33Z |
+| news | ok | 2026-12-05T07:35:38Z |
+| solana_com | failed: HTTP 429 (https://solana.com/data) | 2026-12-05T07:35:37Z |
+| dune | off (optional) | 2026-12-05T07:35:33Z |
 
 _On-chain data served by `https://api.mainnet-beta.solana.com`._

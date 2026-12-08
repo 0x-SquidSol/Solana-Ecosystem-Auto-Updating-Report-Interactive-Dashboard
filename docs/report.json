@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T11:27:45Z",
+  "generated_at": "2026-12-08T00:39:39Z",
   "generator": "heliostat 0.1.0",
   "refresh_interval_minutes": 15,
   "rpc_endpoint": "https://api.mainnet-beta.solana.com",
@@ -21,249 +21,242 @@
           "ok": true,
           "detail": "ok"
         },
-        "slot": 478569699,
-        "block_height": 456578647,
-        "block_time_unix": 1796642853,
-        "epoch": 1107,
-        "epoch_progress_pct": 80.02,
-        "epoch_slot_index": 345702,
+        "slot": 478792524,
+        "block_height": 456801328,
+        "block_time_unix": 1796690366,
+        "epoch": 1108,
+        "epoch_progress_pct": 31.6,
+        "epoch_slot_index": 136526,
         "epoch_slots_total": 432000,
-        "epoch_remaining_hours": 5.1,
+        "epoch_remaining_hours": 17.6,
         "tps_series": [
           [
             29,
-            1112.2
+            2158.5
           ],
           [
             28,
-            1066.4
+            2055.2
           ],
           [
             27,
-            1126.6
+            2114.2
           ],
           [
             26,
-            1499.4
+            2035.6
           ],
           [
             25,
-            1379.2
+            1832.2
           ],
           [
             24,
-            1183.5
+            1949.0
           ],
           [
             23,
-            1152.2
+            1752.4
           ],
           [
             22,
-            1024.7
+            1756.1
           ],
           [
             21,
-            1014.4
+            1992.9
           ],
           [
             20,
-            1125.1
+            2341.4
           ],
           [
             19,
-            991.7
+            2007.8
           ],
           [
             18,
-            916.9
+            1949.5
           ],
           [
             17,
-            1097.7
+            1853.4
           ],
           [
             16,
-            923.7
+            1614.9
           ],
           [
             15,
-            937.3
+            1632.6
           ],
           [
             14,
-            890.5
+            1690.6
           ],
           [
             13,
-            973.0
+            1389.0
           ],
           [
             12,
-            1105.7
+            1768.9
           ],
           [
             11,
-            1149.5
+            1537.4
           ],
           [
             10,
-            1102.7
+            1489.1
           ],
           [
             9,
-            1199.7
+            1224.6
           ],
           [
             8,
-            1100.4
+            1443.9
           ],
           [
             7,
-            1098.2
+            1764.9
           ],
           [
             6,
-            1106.2
+            1633.8
           ],
           [
             5,
-            975.7
+            1669.0
           ],
           [
             4,
-            940.8
+            3012.8
           ],
           [
             3,
-            966.1
+            3530.8
           ],
           [
             2,
-            943.0
+            2842.1
           ],
           [
             1,
-            1125.9
+            2566.9
           ],
           [
             0,
-            968.5
+            2689.2
           ]
         ],
-        "tps_total": 1073.2,
-        "tps_true": 1073.2,
-        "tps_total_peak": 1499.4,
-        "tps_true_peak": 1499.4,
-        "mean_slot_time_secs": 0.213,
+        "tps_total": 1976.6,
+        "tps_true": 1976.6,
+        "tps_total_peak": 3530.8,
+        "tps_true_peak": 3530.8,
+        "mean_slot_time_secs": 0.214,
         "sample_window_minutes": 30
       },
       "error": null,
-      "fetched_at": "2026-12-07T11:27:35Z"
+      "fetched_at": "2026-12-08T00:39:28Z"
     },
     "validators": {
       "ok": true,
       "data": {
-        "active_count": 639,
-        "delinquent_count": 35,
-        "delinquent_stake_pct": 0.05,
-        "stall_buffer_used_pct": 0.2,
+        "active_count": 637,
+        "delinquent_count": 37,
+        "delinquent_stake_pct": 0.04,
+        "stall_buffer_used_pct": 0.1,
         "delinquency_alert": false,
-        "total_stake_sol": 415666810,
+        "total_stake_sol": 414556239,
         "nakamoto_coefficient": 18,
         "top10_stake_pct": 24.8,
-        "top20_stake_pct": 36.0,
+        "top20_stake_pct": 35.9,
         "top_validators": [
           {
             "vote_pubkey": "he1iusunGwqrNtafDtLdhsUQDFvo13z9sUa36PauBtk",
             "node_pubkey": "HEL1USMZKAL2odpNBj2oCjffnFGaYwmbGmyewGv1e2TU",
-            "stake_sol": 16274084,
-            "stake_pct": 3.92,
+            "stake_sol": 16274243,
+            "stake_pct": 3.93,
             "commission_pct": 0
           },
           {
             "vote_pubkey": "CcaHc2L43ZWjwCHART3oZoJvHLAe9hzT2DJNUpBzoTN1",
             "node_pubkey": "Fd7btgySsrjuo25CJCj7oE7VPMyezDhnx7pZkj2v69Nk",
-            "stake_sol": 16122930,
-            "stake_pct": 3.88,
+            "stake_sol": 16182802,
+            "stake_pct": 3.91,
             "commission_pct": 7
           },
           {
             "vote_pubkey": "3N7s9zXMZ4QqvHQR15t5GNHyqc89KduzMP7423eWiD5g",
             "node_pubkey": "DRpbCBMxVnDK7maPM5tGv6MvB3v1sRMC86PZ8okm21hy",
-            "stake_sol": 11313098,
-            "stake_pct": 2.72,
+            "stake_sol": 11051685,
+            "stake_pct": 2.67,
             "commission_pct": 0
           },
           {
             "vote_pubkey": "8GbwASqdpw4dVcwbWUxbHXMrjyQx2aKkoBR5H1GJF8iD",
             "node_pubkey": "E1r4Psq84tHfQ6aPTvvDka4U3u8zPVD7gEUrH25RdxHL",
-            "stake_sol": 10151958,
-            "stake_pct": 2.44,
+            "stake_sol": 10154923,
+            "stake_pct": 2.45,
             "commission_pct": 0
           },
           {
             "vote_pubkey": "51JBzSTU5rAM8gLAVQKgp4WoZerQcSqWC7BitBzgUNAm",
             "node_pubkey": "7jtWrBuj9k2E5RnoHGWSBosBwqwjZMvEnhe9qGLJdhT4",
-            "stake_sol": 10030194,
-            "stake_pct": 2.41,
+            "stake_sol": 10081223,
+            "stake_pct": 2.43,
             "commission_pct": 10
           },
           {
             "vote_pubkey": "26pV97Ce83ZQ6Kz9XT4td8tdoUFPTng8Fb8gPyc53dJx",
             "node_pubkey": "C8Bey3LKVJHVqN6xPTeW8WJfUgFQAeGNBpT4Rp99JP1k",
-            "stake_sol": 9023172,
-            "stake_pct": 2.17,
+            "stake_sol": 9027323,
+            "stake_pct": 2.18,
             "commission_pct": 7
           },
           {
             "vote_pubkey": "CatzoSMUkTRidT5DwBxAC2pEtnwMBTpkCepHkFgZDiqb",
             "node_pubkey": "JUPiTERkf97eKN222JwY7bkpWuJnwqKtT44fsbJfhkr",
-            "stake_sol": 8846835,
-            "stake_pct": 2.13,
+            "stake_sol": 8860043,
+            "stake_pct": 2.14,
             "commission_pct": 5
           },
           {
             "vote_pubkey": "9QU2QSxhb24FUX3Tu2FpczXjpK3VYrvRudywSZaM29mF",
             "node_pubkey": "EvnRmnMrd69kFdbLMxWkTn1icZ7DCceRhvmb2SJXqDo4",
-            "stake_sol": 7926475,
+            "stake_sol": 7932068,
             "stake_pct": 1.91,
             "commission_pct": 7
           },
           {
             "vote_pubkey": "DumiCKHVqoCQKD8roLApzR5Fit8qGV5fVQsJV9sTZk4a",
             "node_pubkey": "Awes4Tr6TX8JDzEhCZY2QVNimT6iD1zWHzf1vNyGvpLM",
-            "stake_sol": 6930094,
+            "stake_sol": 6931308,
             "stake_pct": 1.67,
             "commission_pct": 0
           },
           {
             "vote_pubkey": "DdCNGDpP7qMgoAy6paFzhhak2EeyCZcgjH7ak5u5v28m",
             "node_pubkey": "5pPRHniefFjkiaArbGX3Y8NUysJmQ9tMZg3FrFGwHzSm",
-            "stake_sol": 6389601,
-            "stake_pct": 1.54,
+            "stake_sol": 6409411,
+            "stake_pct": 1.55,
             "commission_pct": 5
           },
           {
             "vote_pubkey": "CvSb7wdQAFpHuSpTYTJnX5SYH4hCfQ9VuGnqrKaKwycB",
             "node_pubkey": "9eGrDohdNTAo61DRHyfMuqKWXqYnA3i254Wiszxe8FoY",
-            "stake_sol": 6360981,
-            "stake_pct": 1.53,
+            "stake_sol": 6086504,
+            "stake_pct": 1.47,
             "commission_pct": 5
           },
           {
             "vote_pubkey": "GHViLgbrJdZDPb6sphRbeuPNM9cmjsFuGWzrTF1sKF5n",
             "node_pubkey": "5Cchr1XGEg7dbBXByV5NY2ad8jfxAM7HA3x8D56rq9Ux",
-            "stake_sol": 6033960,
-            "stake_pct": 1.45,
+            "stake_sol": 6043240,
+            "stake_pct": 1.46,
             "commission_pct": 10
-          },
-          {
-            "vote_pubkey": "HimWQUK61d9wxhw7EYu9jUje7xQiDs4jKexaTSvuCmXE",
-            "node_pubkey": "9rkJMARqK6VBkcxGfKBAwnA44gPAfGxPbPsfsggFNDSQ",
-            "stake_sol": 4716475,
-            "stake_pct": 1.14,
-            "commission_pct": 8
           },
           {
             "vote_pubkey": "HZKopZYvv8v6un2H6KUNVQCnK5zM9emKKezvqhTBSpEc",
@@ -275,71 +268,78 @@
           {
             "vote_pubkey": "2tucttroqFNXsrYeMBQ8LfzKNfgwT2rHBzAF6RzbbHEp",
             "node_pubkey": "Fc6NNdS2j3EmrWbU6Uqt6wsKB5ef72NjaWfNxKYbULGD",
-            "stake_sol": 4435259,
-            "stake_pct": 1.07,
+            "stake_sol": 4466010,
+            "stake_pct": 1.08,
             "commission_pct": 5
+          },
+          {
+            "vote_pubkey": "HimWQUK61d9wxhw7EYu9jUje7xQiDs4jKexaTSvuCmXE",
+            "node_pubkey": "9rkJMARqK6VBkcxGfKBAwnA44gPAfGxPbPsfsggFNDSQ",
+            "stake_sol": 4355837,
+            "stake_pct": 1.05,
+            "commission_pct": 8
           },
           {
             "vote_pubkey": "FKsC411dik9ktS6xPADxs4Fk2SCENvAiuccQHLAPndvk",
             "node_pubkey": "GnC339vkyXRm1jRX69dt9mapPPu2LbzXfSDoxc91qta6",
-            "stake_sol": 4258318,
+            "stake_sol": 4236138,
             "stake_pct": 1.02,
             "commission_pct": 7
           },
           {
             "vote_pubkey": "3ZYJxzCeweSoh2Jj7oCgencFs9y27iKmXJeqYapje1cj",
             "node_pubkey": "EkvdKhULbMFqjKBKotAzGi3kwMvMpYNDKJXXQQmi6C1f",
-            "stake_sol": 4110244,
+            "stake_sol": 4084151,
             "stake_pct": 0.99,
             "commission_pct": 100
           },
           {
             "vote_pubkey": "EcEowA4GKDsdVBF9PNAZa6c9M4WgYG8y4GnpZSUaqioS",
             "node_pubkey": "5ZqveVffQPiUbkjBg4KD9kib1MKHLqiFno4ke9jSq9qk",
-            "stake_sol": 4028492,
+            "stake_sol": 4039725,
             "stake_pct": 0.97,
             "commission_pct": 100
           },
           {
             "vote_pubkey": "AZoCYB4VgoM9DR9f1ZFcBn8xPSbtbqoxZnKJR7tkvEoX",
             "node_pubkey": "FBKFWadXZJahGtFitAsBvbqh5968gLY7dMBBJUoUjeNi",
-            "stake_sol": 3990409,
-            "stake_pct": 0.96,
+            "stake_sol": 4034309,
+            "stake_pct": 0.97,
             "commission_pct": 100
           },
           {
             "vote_pubkey": "HkFuE9NJahP7uA8RooXtp64UQb7XNUMVisWsJTgx3far",
             "node_pubkey": "A1vqhA2fS6K7CvHsJKX1ACcHJFEmyRg4KuR5pctHANy4",
-            "stake_sol": 3967489,
+            "stake_sol": 3967377,
+            "stake_pct": 0.96,
+            "commission_pct": 100
+          },
+          {
+            "vote_pubkey": "G9x1mqewTeVnXLmv3FamYD5tq1AdS395RHH3MLQPj6TY",
+            "node_pubkey": "BtsmiEEvnSuUnKxqXj2PZRYpPJAc7C34mGz8gtJ1DAaH",
+            "stake_sol": 3947107,
             "stake_pct": 0.95,
             "commission_pct": 100
           },
           {
             "vote_pubkey": "H74qox1GASBWd94FWMyy6GVAbRVLf9SAMgbJ1tzSUAst",
             "node_pubkey": "Hz5aLvpKScNWoe9YZWxBLrQA3qzHJivBGtfciMekk8m5",
-            "stake_sol": 3945779,
+            "stake_sol": 3938345,
             "stake_pct": 0.95,
-            "commission_pct": 100
-          },
-          {
-            "vote_pubkey": "G9x1mqewTeVnXLmv3FamYD5tq1AdS395RHH3MLQPj6TY",
-            "node_pubkey": "BtsmiEEvnSuUnKxqXj2PZRYpPJAc7C34mGz8gtJ1DAaH",
-            "stake_sol": 3918436,
-            "stake_pct": 0.94,
             "commission_pct": 100
           },
           {
             "vote_pubkey": "8Pep3GmYiijRALqrMKpez92cxvF4YPTzoZg83uXh14pW",
             "node_pubkey": "87CcUxpyR72ZyfaZirj86mqkbk5uuU2EfnwTegVMLJL5",
-            "stake_sol": 3778332,
+            "stake_sol": 3776876,
             "stake_pct": 0.91,
             "commission_pct": 0
           },
           {
             "vote_pubkey": "shft7Fry1js37Hm9wq4dfwcZSp2DyKszeWMvEpjYCQ1",
             "node_pubkey": "shftkxnsXmqAkmLgz9Mn7bNB5Fr6mKgFc58kFHfVikj",
-            "stake_sol": 3752937,
-            "stake_pct": 0.9,
+            "stake_sol": 3753501,
+            "stake_pct": 0.91,
             "commission_pct": 0
           },
           {
@@ -352,81 +352,75 @@
         ],
         "all_validators": [
           [
-            16274084,
+            16274243,
             0,
             "he1i..uBtk",
             "agave"
           ],
           [
-            16122930,
+            16182802,
             7,
             "CcaH..oTN1",
             "agave"
           ],
           [
-            11313098,
+            11051685,
             0,
             "3N7s..iD5g",
             "agave"
           ],
           [
-            10151958,
+            10154923,
             0,
             "8Gbw..F8iD",
             "agave"
           ],
           [
-            10030194,
+            10081223,
             10,
             "51JB..UNAm",
             "agave"
           ],
           [
-            9023172,
+            9027323,
             7,
             "26pV..3dJx",
             "agave"
           ],
           [
-            8846835,
+            8860043,
             5,
             "Catz..Diqb",
             "agave"
           ],
           [
-            7926475,
+            7932068,
             7,
             "9QU2..29mF",
             "agave"
           ],
           [
-            6930094,
+            6931308,
             0,
             "Dumi..Zk4a",
             "agave"
           ],
           [
-            6389601,
+            6409411,
             5,
             "DdCN..v28m",
             "agave"
           ],
           [
-            6360981,
+            6086504,
             5,
             "CvSb..wycB",
             "agave"
           ],
           [
-            6033960,
+            6043240,
             10,
             "GHVi..KF5n",
-            "agave"
-          ],
-          [
-            4716475,
-            8,
-            "HimW..CmXE",
             "agave"
           ],
           [
@@ -436,61 +430,67 @@
             "agave"
           ],
           [
-            4435259,
+            4466010,
             5,
             "2tuc..bHEp",
             "agave"
           ],
           [
-            4258318,
+            4355837,
+            8,
+            "HimW..CmXE",
+            "agave"
+          ],
+          [
+            4236138,
             7,
             "FKsC..ndvk",
             "agave"
           ],
           [
-            4110244,
+            4084151,
             100,
             "3ZYJ..e1cj",
             "agave"
           ],
           [
-            4028492,
+            4039725,
             100,
             "EcEo..qioS",
             "agave"
           ],
           [
-            3990409,
+            4034309,
             100,
             "AZoC..vEoX",
             "agave"
           ],
           [
-            3967489,
+            3967377,
             100,
             "HkFu..3far",
             "agave"
           ],
           [
-            3945779,
-            100,
-            "H74q..UAst",
-            "agave"
-          ],
-          [
-            3918436,
+            3947107,
             100,
             "G9x1..j6TY",
             "agave"
           ],
           [
-            3778332,
+            3938345,
+            100,
+            "H74q..UAst",
+            "agave"
+          ],
+          [
+            3776876,
             0,
             "8Pep..14pW",
             "agave"
           ],
           [
-            3752937,
+            3753501,
             0,
             "shft..YCQ1",
             "agave"
@@ -502,31 +502,31 @@
             "agave"
           ],
           [
-            3548372,
+            3563905,
             10,
             "KRAK..2dag",
             "agave"
           ],
           [
-            3293845,
+            3294307,
             5,
             "AuGw..zg9m",
             "agave"
           ],
           [
-            3255814,
+            3259830,
             8,
             "AaVs..Wy1H",
             "agave"
           ],
           [
-            3078570,
+            3079023,
             2,
             "9jTo..3PTu",
             "agave"
           ],
           [
-            2963507,
+            2968007,
             100,
             "bith..c2da",
             "agave"
@@ -538,13 +538,13 @@
             "agave"
           ],
           [
-            2624903,
+            2625276,
             5,
             "23Xq..QEFr",
             "agave"
           ],
           [
-            2518409,
+            2515897,
             0,
             "J1to..Mr4X",
             "agave"
@@ -610,7 +610,7 @@
             "agave"
           ],
           [
-            2485600,
+            2495938,
             10,
             "Ak5B..fiqR",
             "agave"
@@ -622,21 +622,15 @@
             "agave"
           ],
           [
-            2394849,
+            2395213,
             0,
             "JEJz..Hvmk",
             "agave"
           ],
           [
-            2365541,
+            2365941,
             0,
             "2iWX..EFMJ",
-            "agave"
-          ],
-          [
-            2329416,
-            0,
-            "DriF..HRpp",
             "agave"
           ],
           [
@@ -646,7 +640,7 @@
             "agave"
           ],
           [
-            2214880,
+            2215178,
             10,
             "6aow..VGPs",
             "agave"
@@ -655,6 +649,12 @@
             2182667,
             100,
             "CxFH..okA8",
+            "agave"
+          ],
+          [
+            2157847,
+            0,
+            "DriF..HRpp",
             "agave"
           ],
           [
@@ -676,13 +676,13 @@
             "agave"
           ],
           [
-            1978640,
+            1978940,
             0,
             "4AUE..UBBW",
             "agave"
           ],
           [
-            1939019,
+            1939297,
             1,
             "9Dia..T4dy",
             "agave"
@@ -694,10 +694,10 @@
             "agave"
           ],
           [
-            1928931,
+            1929204,
             1,
             "H43A..C25C",
-            "agave"
+            "firedancer"
           ],
           [
             1881605,
@@ -724,61 +724,61 @@
             "agave"
           ],
           [
-            1753819,
+            1754042,
             0,
             "LSTm..Y6Ys",
             "agave"
           ],
           [
-            1660086,
-            4,
-            "34kE..B9AB",
-            "agave"
-          ],
-          [
-            1630364,
-            0,
-            "2NxE..GU9P",
-            "agave"
-          ],
-          [
-            1601803,
+            1686899,
             8,
             "Chor..Y5KE",
             "agave"
           ],
           [
-            1601582,
+            1658569,
+            4,
+            "34kE..B9AB",
+            "agave"
+          ],
+          [
+            1623353,
+            0,
+            "2NxE..GU9P",
+            "agave"
+          ],
+          [
+            1601772,
             5,
             "hsdt..fsLT",
             "agave"
           ],
           [
-            1507144,
+            1507303,
             5,
             "Dier..KevU",
             "agave"
           ],
           [
-            1465324,
+            1465326,
             0,
             "EARN..BS72",
             "agave"
           ],
           [
-            1462917,
+            1463437,
             8,
             "ERut..CtLi",
             "agave"
           ],
           [
-            1459316,
+            1456286,
             8,
             "Gqcu..STWK",
             "agave"
           ],
           [
-            1449498,
+            1449824,
             0,
             "3JD3..FrXf",
             "agave"
@@ -790,37 +790,37 @@
             "agave"
           ],
           [
-            1433145,
+            1433360,
             5,
             "FsT8..966r",
             "agave"
           ],
           [
-            1401548,
+            1401752,
             0,
             "g5kw..dzyn",
             "agave"
           ],
           [
-            1388394,
+            1397503,
             5,
             "BbM5..mt2x",
             "agave"
           ],
           [
-            1384341,
+            1384611,
             0,
             "BLAD..atZ2",
             "agave"
           ],
           [
-            1339416,
+            1339272,
             0,
             "GvZE..me1e",
             "agave"
           ],
           [
-            1332726,
+            1333300,
             0,
             "HxRr..UVWH",
             "agave"
@@ -838,19 +838,19 @@
             "agave"
           ],
           [
-            1318669,
+            1319678,
             7,
             "HCvn..Vzin",
             "agave"
           ],
           [
-            1312374,
+            1312308,
             8,
             "6D2j..cHx9",
             "agave"
           ],
           [
-            1298976,
+            1299083,
             5,
             "9jYF..vcRw",
             "agave"
@@ -862,13 +862,13 @@
             "agave"
           ],
           [
-            1246807,
+            1246984,
             0,
             "Haz7..3ab6",
             "agave"
           ],
           [
-            1231317,
+            1231496,
             0,
             "7KVn..jQPN",
             "agave"
@@ -880,7 +880,7 @@
             "agave"
           ],
           [
-            1154234,
+            1154405,
             0,
             "5orR..Bkcv",
             "agave"
@@ -898,25 +898,25 @@
             "agave"
           ],
           [
-            1117084,
+            1112457,
             5,
             "8hPk..SFJH",
             "agave"
           ],
           [
-            1108994,
+            1109154,
             0,
             "3tUZ..DrxW",
             "agave"
           ],
           [
-            1057515,
+            1057679,
             0,
             "8uEg..KRYM",
             "agave"
           ],
           [
-            1056929,
+            1057086,
             1,
             "71nn..tiDJ",
             "agave"
@@ -928,301 +928,301 @@
             "agave"
           ],
           [
-            1037340,
+            1037485,
             5,
             "A5ed..SdDw",
             "agave"
           ],
           [
-            1013907,
+            1014055,
             0,
             "HEYb..W2pQ",
             "firedancer"
           ],
           [
-            1007886,
+            1008030,
             0,
             "5sMm..fxMx",
             "agave"
           ],
           [
-            1001422,
-            40,
-            "Atvn..6AMF",
-            "agave"
-          ],
-          [
-            998776,
+            1004285,
             0,
             "AS3n..yr1t",
             "agave"
           ],
           [
-            991779,
+            1001518,
+            40,
+            "Atvn..6AMF",
+            "agave"
+          ],
+          [
+            992422,
             0,
             "DsiG..LJjx",
             "agave"
           ],
           [
-            977731,
+            977910,
             5,
             "ANCV..6jch",
             "agave"
           ],
           [
-            911409,
+            912123,
             5,
             "Ha1V..RPDQ",
             "agave"
           ],
           [
-            901124,
+            901266,
             0,
             "AiDo..PqFX",
             "agave"
           ],
           [
-            899637,
+            899571,
             0,
             "F5b1..SEXK",
             "agave"
           ],
           [
-            890702,
+            890821,
             3,
             "3RGS..hN8y",
             "agave"
           ],
           [
-            830574,
+            830687,
             2,
             "4aX1..vkwA",
             "agave"
           ],
           [
-            830300,
+            830421,
             2,
             "2czz..YWkr",
             "agave"
           ],
           [
-            823867,
+            829185,
             0,
             "CooL..jDzr",
             "agave"
           ],
           [
-            810067,
+            810185,
             3,
             "C89g..eEx3",
             "agave"
           ],
           [
-            805832,
+            805985,
             0,
             "7tKW..cNHZ",
             "agave"
           ],
           [
-            798888,
+            797435,
             10,
             "GEM1..DvpB",
             "agave"
           ],
           [
-            788034,
+            793527,
             5,
             "48Za..y9iV",
             "agave"
           ],
           [
-            786406,
-            8,
-            "CKYF..EFHX",
-            "agave"
-          ],
-          [
-            778216,
+            778332,
             0,
             "2hK2..vvPm",
             "agave"
           ],
           [
-            776681,
+            776792,
             0,
             "AXVw..p3Qb",
             "agave"
           ],
           [
-            774008,
+            774114,
             5,
             "7opS..Dnjd",
             "agave"
           ],
           [
-            769301,
+            769419,
             0,
             "FKBP..5rSa",
             "agave"
           ],
           [
-            752649,
+            757071,
+            8,
+            "CKYF..EFHX",
+            "agave"
+          ],
+          [
+            754728,
             0,
             "SKRu..MVVA",
             "agave"
           ],
           [
-            701333,
+            701640,
             0,
             "2HQ5..emJB",
             "agave"
           ],
           [
-            695572,
+            696230,
             5,
             "BN6E..yuDW",
             "agave"
           ],
           [
-            682487,
+            681171,
             0,
             "bkpk..cwDx",
             "agave"
           ],
           [
-            667292,
-            7,
-            "Cpfv..t9Sr",
-            "agave"
-          ],
-          [
-            666266,
+            671307,
             0,
             "6F5x..adfZ",
             "agave"
           ],
           [
-            650878,
+            670429,
+            7,
+            "Cpfv..t9Sr",
+            "agave"
+          ],
+          [
+            650964,
             5,
             "RNXp..Rohq",
             "agave"
           ],
           [
-            646020,
+            646666,
             5,
             "HJmf..uRMU",
             "agave"
           ],
           [
-            641487,
+            642227,
             0,
             "Pond..q2u4",
             "agave"
           ],
           [
-            635746,
+            635825,
             8,
             "Beac..jDBo",
             "agave"
           ],
           [
-            620290,
+            620936,
             5,
             "Va1i..uYKj",
             "agave"
           ],
           [
-            618697,
+            618814,
             8,
             "beef..uTar",
             "agave"
           ],
           [
-            602259,
+            603864,
             10,
             "Fiij..4BWS",
             "agave"
           ],
           [
-            581285,
+            581919,
             5,
             "6q1V..sW23",
             "agave"
           ],
           [
-            552931,
+            554427,
             100,
             "EcLP..Syr5",
             "agave"
           ],
           [
-            545486,
+            546750,
             0,
             "GREE..ixMv",
             "agave"
           ],
           [
-            542219,
+            542878,
             0,
             "oRAn..ymSe",
             "agave"
           ],
           [
-            532816,
+            532892,
             1,
             "8UHn..iRjD",
             "agave"
           ],
           [
-            520957,
-            0,
-            "5s3v..YcYK",
-            "agave"
-          ],
-          [
-            519565,
-            5,
-            "CAf8..PhNY",
-            "agave"
-          ],
-          [
-            517117,
-            5,
-            "7VGU..rxNk",
-            "agave"
-          ],
-          [
-            514560,
-            4,
-            "J1to..J9Qv",
-            "agave"
-          ],
-          [
-            509764,
-            0,
-            "HHLM..ubgq",
-            "agave"
-          ],
-          [
-            504486,
+            526830,
             0,
             "J1to..pyqV",
             "agave"
           ],
           [
-            504064,
+            522203,
+            0,
+            "5s3v..YcYK",
+            "agave"
+          ],
+          [
+            520115,
+            5,
+            "CAf8..PhNY",
+            "agave"
+          ],
+          [
+            514586,
+            4,
+            "J1to..J9Qv",
+            "agave"
+          ],
+          [
+            510783,
+            5,
+            "7VGU..rxNk",
+            "agave"
+          ],
+          [
+            509392,
+            0,
+            "HHLM..ubgq",
+            "agave"
+          ],
+          [
+            504140,
             0,
             "J1to..Jeqq",
             "agave"
           ],
           [
-            503157,
+            503229,
             5,
             "67qy..mVTh",
             "agave"
           ],
           [
-            494917,
+            496010,
             0,
             "5iJD..EP9z",
             "agave"
@@ -1234,295 +1234,295 @@
             "agave"
           ],
           [
-            475838,
+            475940,
             0,
             "2WUC..dvzv",
             "agave"
           ],
           [
-            451403,
-            0,
-            "4jEH..kCft",
+            463657,
+            5,
+            "Dyjo..Nx9u",
             "agave"
           ],
           [
-            450808,
-            5,
-            "Dyjo..Nx9u",
+            452582,
+            0,
+            "4jEH..kCft",
             "agave"
           ],
           [
             450001,
             100,
             "HeQ9..U3RA",
-            "agave"
+            "firedancer"
           ],
           [
-            446612,
+            446677,
             5,
             "GMeW..kdBP",
             "agave"
           ],
           [
-            446587,
+            446390,
             3,
             "Coge..PcBJ",
             "agave"
           ],
           [
-            437909,
+            440945,
             0,
             "5Stc..SNvf",
             "agave"
           ],
           [
-            420669,
+            420745,
             0,
             "HMV1..fQLc",
             "agave"
           ],
           [
-            415805,
+            415862,
             6,
             "RBFv..m12Y",
             "agave"
           ],
           [
-            413519,
+            413583,
             0,
             "J5C5..bu75",
             "agave"
           ],
           [
-            411451,
+            411505,
             3,
             "6Xtf..ZLcy",
             "agave"
           ],
           [
-            408624,
-            5,
-            "GE6a..cAiL",
-            "agave"
-          ],
-          [
-            408320,
+            408755,
             0,
             "AVD6..kbta",
             "agave"
           ],
           [
-            401674,
+            408207,
+            5,
+            "GE6a..cAiL",
+            "agave"
+          ],
+          [
+            402285,
             0,
             "BxFf..MotU",
             "agave"
           ],
           [
-            396682,
+            396745,
             0,
             "DMSu..4Qt5",
             "agave"
           ],
           [
-            392052,
-            5,
-            "A9mz..dysh",
-            "agave"
-          ],
-          [
-            388656,
-            5,
-            "stea..cTVr",
-            "agave"
-          ],
-          [
-            388616,
-            5,
-            "juic..e6Nx",
-            "agave"
-          ],
-          [
-            385711,
-            0,
-            "528h..qMg5",
-            "agave"
-          ],
-          [
-            385475,
+            394905,
             0,
             "hy1o..EufW",
             "agave"
           ],
           [
-            382648,
+            392109,
+            5,
+            "A9mz..dysh",
+            "agave"
+          ],
+          [
+            389359,
+            5,
+            "stea..cTVr",
+            "agave"
+          ],
+          [
+            389000,
+            5,
+            "juic..e6Nx",
+            "agave"
+          ],
+          [
+            385790,
+            0,
+            "528h..qMg5",
+            "agave"
+          ],
+          [
+            382704,
             5,
             "7kqp..ht4N",
             "agave"
           ],
           [
-            378363,
+            378971,
             5,
             "4Psi..tmSN",
             "agave"
           ],
           [
-            377464,
+            377520,
             5,
             "Cert..hvLu",
             "agave"
           ],
           [
-            372682,
+            373289,
             0,
             "Aurs..4hHJ",
             "agave"
           ],
           [
-            367380,
-            5,
-            "8xG2..MYbN",
-            "agave"
-          ],
-          [
-            367274,
+            369457,
             5,
             "8VXS..FkE2",
             "agave"
           ],
           [
-            360640,
+            367984,
+            5,
+            "8xG2..MYbN",
+            "agave"
+          ],
+          [
+            359004,
             0,
             "4tuM..JHNM",
             "agave"
           ],
           [
-            355793,
+            355845,
             0,
             "DgPH..GGq9",
             "agave"
           ],
           [
-            355428,
-            0,
-            "BDn3..qd5g",
-            "agave"
-          ],
-          [
-            354644,
+            354693,
             0,
             "AGJm..JBsy",
             "agave"
           ],
           [
-            353278,
+            354040,
             0,
             "gfR2..hTNC",
             "agave"
           ],
           [
-            351299,
+            350999,
             4,
             "J1to..QKdB",
             "agave"
           ],
           [
-            347561,
+            347293,
             4,
             "J2nU..sYRp",
             "agave"
           ],
           [
-            345132,
+            345179,
             5,
             "3Gzm..mw3X",
             "agave"
           ],
           [
-            343941,
+            343986,
             10,
             "GLCr..gSZX",
             "agave"
           ],
           [
-            342554,
+            343159,
             0,
             "1Dad..usbE",
             "agave"
           ],
           [
-            342384,
+            342830,
             5,
             "mint..96iR",
             "agave"
           ],
           [
-            326925,
+            327520,
             5,
             "78Qv..kX6E",
             "agave"
           ],
           [
-            326100,
+            326700,
             5,
             "FRTc..rk8X",
             "agave"
           ],
           [
-            317596,
-            5,
-            "CCxS..ChGr",
-            "agave"
-          ],
-          [
-            315856,
+            326415,
             0,
             "soLS..rHrz",
             "agave"
           ],
           [
-            315713,
+            318195,
+            5,
+            "CCxS..ChGr",
+            "agave"
+          ],
+          [
+            316641,
             0,
             "9sWY..N5rk",
             "agave"
           ],
           [
-            314324,
+            315005,
             5,
             "purP..g3uX",
             "agave"
           ],
           [
-            310405,
+            310452,
             0,
             "685N..FiTd",
             "agave"
           ],
           [
-            308041,
+            308663,
             0,
             "8zuM..9xBc",
             "agave"
           ],
           [
-            305521,
+            306473,
             5,
             "JnGG..DmuM",
             "agave"
           ],
           [
-            304277,
+            304326,
             0,
             "2NXw..k4ht",
             "agave"
           ],
           [
-            300481,
+            300523,
             0,
             "538i..BaGu",
             "agave"
           ],
           [
-            300064,
+            300317,
+            0,
+            "mnvk..Wwqe",
+            "agave"
+          ],
+          [
+            300303,
             0,
             "BBzW..44yo",
             "agave"
@@ -1540,57 +1540,63 @@
             "agave"
           ],
           [
-            299848,
+            299892,
             0,
             "FrtC..yfKP",
             "agave"
           ],
           [
-            299754,
-            0,
-            "mnvk..Wwqe",
-            "agave"
-          ],
-          [
-            298893,
+            299573,
             5,
             "R4sp..AdRy",
             "agave"
           ],
           [
-            298228,
+            299455,
             0,
             "9wQQ..RsHK",
             "agave"
           ],
           [
-            297447,
+            297490,
             5,
             "Rayd..otrV",
             "agave"
           ],
           [
-            296695,
+            297153,
             5,
             "EBVj..Ph81",
             "agave"
           ],
           [
-            293720,
+            294223,
             5,
             "86Sw..8sXo",
             "agave"
           ],
           [
-            289054,
+            289112,
             0,
             "Ec55..7r9B",
             "agave"
           ],
           [
-            288450,
+            288491,
             8,
             "HjQu..5q3n",
+            "agave"
+          ],
+          [
+            286182,
+            0,
+            "48ox..QNuf",
+            "agave"
+          ],
+          [
+            286104,
+            4,
+            "FACq..v8QJ",
             "agave"
           ],
           [
@@ -1600,1845 +1606,1833 @@
             "agave"
           ],
           [
-            285649,
-            4,
-            "FACq..v8QJ",
-            "agave"
-          ],
-          [
-            285593,
-            0,
-            "48ox..QNuf",
-            "agave"
-          ],
-          [
-            282931,
+            282967,
             8,
             "6x9u..kQPx",
             "agave"
           ],
           [
-            282902,
+            282852,
             0,
             "6anB..H9LZ",
             "agave"
           ],
           [
-            281852,
+            281907,
             0,
             "A9jR..iRQc",
             "agave"
           ],
           [
-            279652,
+            279805,
             0,
             "Eajf..sqyd",
             "agave"
           ],
           [
-            278995,
+            279587,
             5,
             "VotE..PxXq",
             "agave"
           ],
           [
-            277213,
+            277854,
             5,
             "tri1..VQeT",
             "agave"
           ],
           [
-            275036,
+            276326,
             0,
             "6JfB..wFtQ",
             "agave"
           ],
           [
-            271805,
+            272368,
             0,
             "ALPH..tFVT",
             "agave"
           ],
           [
-            271315,
+            272292,
             0,
             "SBLZ..AA2E",
             "agave"
           ],
           [
-            268801,
-            3,
-            "2Bgb..v3Ez",
-            "agave"
-          ],
-          [
-            268715,
+            269262,
             0,
             "vote..UJjd",
             "agave"
           ],
           [
-            262419,
+            268836,
+            3,
+            "2Bgb..v3Ez",
+            "agave"
+          ],
+          [
+            267155,
+            0,
+            "BDn3..qd5g",
+            "agave"
+          ],
+          [
+            263008,
             5,
             "abc1..VNkY",
             "agave"
           ],
           [
-            262061,
+            262607,
             5,
             "adra..1gbP",
             "agave"
           ],
           [
-            259936,
+            260539,
             5,
             "grid..o7BM",
             "agave"
           ],
           [
-            259563,
+            260149,
             5,
             "vote..JAaj",
             "agave"
           ],
           [
-            258771,
+            258804,
             10,
             "G83j..2Qys",
             "agave"
           ],
           [
-            255287,
+            255875,
             5,
             "radY..udQz",
             "agave"
           ],
           [
-            255286,
+            255875,
             5,
             "SLND..cjWy",
             "agave"
           ],
           [
-            252160,
+            253532,
             0,
             "BoNK..Bdim",
             "agave"
           ],
           [
-            251712,
+            251747,
             5,
             "EhFq..MSBM",
             "agave"
           ],
           [
-            251103,
+            251136,
             8,
             "A9V5..kCMo",
             "agave"
           ],
           [
-            248511,
+            248635,
             0,
             "3Xn3..98f7",
             "agave"
           ],
           [
-            246957,
+            247542,
             5,
             "4PL2..uQPg",
             "agave"
           ],
           [
-            244810,
+            245401,
             0,
             "C616..zMX6",
             "agave"
           ],
           [
-            239713,
+            240675,
             0,
             "3VZH..ooYM",
             "agave"
           ],
           [
-            238163,
+            238750,
             5,
             "unRg..Trdk",
             "agave"
           ],
           [
-            237666,
+            237700,
             0,
             "GVYt..iotL",
             "agave"
           ],
           [
-            235215,
+            235781,
             5,
             "HMk1..F9ib",
             "agave"
           ],
           [
-            233999,
+            235435,
             3,
             "H2tJ..uydk",
             "agave"
           ],
           [
-            229324,
+            229909,
             5,
             "TREE..GagK",
             "agave"
           ],
           [
-            228775,
+            229357,
             5,
             "9f7d..VwG7",
             "agave"
           ],
           [
-            226304,
-            5,
-            "Ehdn..T7RS",
-            "agave"
-          ],
-          [
-            225930,
+            227533,
             0,
             "B1w6..RKE9",
             "agave"
           ],
           [
-            225057,
+            226886,
             5,
-            "GkwA..K3vG",
+            "Ehdn..T7RS",
             "agave"
           ],
           [
-            224531,
+            225734,
             0,
             "NoRD..tY4m",
             "agave"
           ],
           [
-            223685,
+            225079,
+            5,
+            "GkwA..K3vG",
+            "agave"
+          ],
+          [
+            223717,
             5,
             "FdGc..cdV9",
             "agave"
           ],
           [
-            222101,
+            223626,
             0,
             "anza..LmGz",
             "agave"
           ],
           [
-            221518,
+            222309,
             4,
             "gaTo..HFWF",
             "agave"
           ],
           [
-            220969,
+            221600,
             0,
             "PUFF..Qqwp",
             "agave"
           ],
           [
-            218931,
+            219515,
             5,
             "49DJ..dHru",
             "agave"
           ],
           [
-            218811,
+            219394,
             5,
             "7MKU..D98h",
             "agave"
           ],
           [
-            216511,
+            217096,
             5,
             "MkyL..shrk",
             "agave"
           ],
           [
-            216261,
+            216928,
             5,
             "DFQj..fgyP",
             "agave"
           ],
           [
-            215948,
-            0,
-            "Mxv1..6ox2",
-            "agave"
-          ],
-          [
-            213846,
-            5,
-            "6hkf..krf1",
-            "agave"
-          ],
-          [
-            213720,
+            214300,
             5,
             "HeTy..GPNS",
             "agave"
           ],
           [
-            213596,
-            1,
-            "GB44..bFJr",
+            214149,
+            5,
+            "6hkf..krf1",
             "agave"
           ],
           [
-            212511,
+            213321,
             5,
             "uTnZ..Rk34",
             "agave"
           ],
           [
-            212498,
+            213189,
             0,
             "3ZUQ..8JkQ",
             "agave"
           ],
           [
-            211735,
+            212317,
             5,
             "D9Bc..aHeh",
             "agave"
           ],
           [
-            210763,
-            0,
-            "D3QP..Rxuj",
-            "agave"
-          ],
-          [
-            210630,
+            211126,
             5,
             "ReFi..9NUx",
             "agave"
           ],
           [
-            209612,
+            209643,
             0,
             "BeSo..LkcV",
             "agave"
           ],
           [
-            207851,
+            208432,
             5,
             "Cer1..VvYZ",
             "agave"
           ],
           [
-            207699,
+            208282,
             5,
             "STea..yDgx",
             "agave"
           ],
           [
-            207656,
+            208021,
             5,
             "5BAi..uBPZ",
             "agave"
           ],
           [
-            205884,
-            8,
-            "55L7..dFRo",
-            "agave"
-          ],
-          [
-            205383,
+            205962,
             5,
             "4QhN..8Zg2",
             "agave"
           ],
           [
-            204969,
+            205913,
+            8,
+            "55L7..dFRo",
+            "agave"
+          ],
+          [
+            205553,
             5,
             "EZCQ..XzhX",
             "agave"
           ],
           [
-            204188,
+            204765,
             5,
             "Stak..4dFp",
             "agave"
           ],
           [
-            202038,
+            202839,
             5,
             "Step..2LJp",
             "agave"
           ],
           [
-            200783,
+            201711,
             5,
             "fdvt..Jtfm",
             "agave"
           ],
           [
-            199899,
+            199930,
             4,
             "57Qg..gaHp",
             "agave"
           ],
           [
-            198912,
+            199491,
             5,
             "BdM7..SvMS",
             "agave"
           ],
           [
-            198487,
+            199068,
             0,
             "BH2P..J2gQ",
             "agave"
           ],
           [
-            198353,
+            198932,
             5,
             "1ggy..kaFh",
             "agave"
           ],
           [
-            198259,
-            5,
-            "FCvN..KTHa",
-            "agave"
-          ],
-          [
-            198024,
+            198902,
             0,
             "H9p8..YAtL",
             "agave"
           ],
           [
-            197894,
+            198838,
+            5,
+            "FCvN..KTHa",
+            "agave"
+          ],
+          [
+            198544,
+            0,
+            "D3QP..Rxuj",
+            "agave"
+          ],
+          [
+            198219,
             5,
             "5iZ5..uaVM",
             "agave"
           ],
           [
-            197608,
+            198144,
             5,
             "2DNG..fN46",
             "agave"
           ],
           [
-            197094,
+            197107,
             0,
             "242y..6RYt",
             "agave"
           ],
           [
-            195960,
+            196599,
             5,
             "dcnt..w6Cb",
             "agave"
           ],
           [
-            194518,
+            195100,
             5,
             "686J..H4bu",
             "agave"
           ],
           [
-            193659,
+            194214,
             5,
             "74y2..DW59",
             "agave"
           ],
           [
-            193594,
+            194150,
             5,
             "Simp..D1hp",
             "agave"
           ],
           [
-            193047,
-            8,
-            "XzML..chho",
-            "agave"
-          ],
-          [
-            192509,
+            193152,
             0,
             "CiTY..qMVe",
             "agave"
           ],
           [
-            192318,
+            192897,
             4,
             "2het..S3tf",
             "agave"
           ],
           [
-            192108,
+            192688,
             5,
             "Pine..AHe3",
             "agave"
           ],
           [
-            191582,
+            192095,
             5,
             "Dfpd..Vmrq",
             "agave"
           ],
           [
-            191134,
+            191550,
             0,
             "HLM6..E2CU",
             "agave"
           ],
           [
-            187916,
+            189198,
             0,
             "pt1L..inft",
             "agave"
           ],
           [
-            187901,
+            188613,
             0,
             "FahW..BSwb",
             "agave"
           ],
           [
-            185288,
-            0,
-            "cove..mVZj",
+            186646,
+            8,
+            "XzML..chho",
             "agave"
           ],
           [
-            185233,
+            186422,
             0,
             "5szs..7yNh",
             "agave"
           ],
           [
-            184994,
+            185838,
+            0,
+            "cove..mVZj",
+            "agave"
+          ],
+          [
+            185576,
             5,
             "9gX9..nr5t",
             "agave"
           ],
           [
-            184720,
+            185271,
             5,
             "Ecjt..ALT4",
             "agave"
           ],
           [
-            184059,
+            184609,
             5,
             "GptP..6uN1",
             "agave"
           ],
           [
-            183570,
+            184306,
             0,
             "7PmW..aA8o",
             "agave"
           ],
           [
-            183038,
+            183618,
             0,
             "9G19..WEuW",
             "agave"
           ],
           [
-            182220,
+            182771,
             0,
             "2g2Q..8sCq",
             "agave"
           ],
           [
-            181257,
-            4,
-            "Gref..og6s",
-            "agave"
-          ],
-          [
-            181105,
-            5,
-            "3vws..bASy",
-            "agave"
-          ],
-          [
-            181053,
-            5,
-            "1KXz..aHkm",
-            "agave"
-          ],
-          [
-            180900,
-            0,
-            "nyms..mYaQ",
-            "agave"
-          ],
-          [
-            180104,
-            5,
-            "Ac1b..vyfc",
-            "agave"
-          ],
-          [
-            178994,
-            5,
-            "FwLs..NTmv",
-            "agave"
-          ],
-          [
-            178950,
+            182036,
             5,
             "i6PZ..Pjxb",
             "agave"
           ],
           [
-            178467,
+            181841,
+            4,
+            "Gref..og6s",
+            "agave"
+          ],
+          [
+            181661,
+            5,
+            "3vws..bASy",
+            "agave"
+          ],
+          [
+            181583,
+            5,
+            "1KXz..aHkm",
+            "agave"
+          ],
+          [
+            181484,
+            0,
+            "nyms..mYaQ",
+            "agave"
+          ],
+          [
+            180666,
+            5,
+            "Ac1b..vyfc",
+            "agave"
+          ],
+          [
+            179746,
+            5,
+            "FwLs..NTmv",
+            "agave"
+          ],
+          [
+            179046,
             5,
             "GzjM..EFnp",
             "agave"
           ],
           [
-            176976,
+            177530,
             5,
             "GMpK..Jjbh",
             "agave"
           ],
           [
-            175339,
+            176746,
             5,
             "H6rb..fyBE",
             "agave"
           ],
           [
-            174088,
-            5,
-            "PKvG..WxuA",
-            "agave"
-          ],
-          [
-            173547,
-            0,
-            "BmMV..wE7D",
-            "agave"
-          ],
-          [
-            172392,
-            5,
-            "FN2B..xZDw",
-            "agave"
-          ],
-          [
-            172109,
-            5,
-            "Neod..hZNk",
-            "agave"
-          ],
-          [
-            171509,
-            0,
-            "9ymU..zuC1",
-            "agave"
-          ],
-          [
-            171496,
-            5,
-            "jag7..BUUf",
-            "agave"
-          ],
-          [
-            171092,
-            0,
-            "4Yyk..C6wf",
-            "agave"
-          ],
-          [
-            170933,
-            0,
-            "DPms..Qcao",
-            "agave"
-          ],
-          [
-            170440,
-            5,
-            "capy..5z7n",
-            "agave"
-          ],
-          [
-            170248,
-            5,
-            "AuBB..bzdA",
-            "agave"
-          ],
-          [
-            169781,
-            0,
-            "3iPu..MhCD",
-            "agave"
-          ],
-          [
-            168964,
-            0,
-            "7S9d..m3hm",
-            "agave"
-          ],
-          [
-            168947,
-            0,
-            "Hmq1..cB4n",
-            "agave"
-          ],
-          [
-            168898,
-            5,
-            "punK..feyP",
-            "agave"
-          ],
-          [
-            168641,
-            0,
-            "FLCr..A4U4",
-            "agave"
-          ],
-          [
-            168267,
-            5,
-            "QWme..joie",
-            "agave"
-          ],
-          [
-            168208,
-            5,
-            "Ebm1..mXmR",
-            "agave"
-          ],
-          [
-            167457,
-            5,
-            "2wUh..acLc",
-            "agave"
-          ],
-          [
-            166929,
-            5,
-            "7Eg4..qxCy",
-            "agave"
-          ],
-          [
-            166594,
-            5,
-            "9Gko..u25x",
-            "agave"
-          ],
-          [
-            166540,
-            5,
-            "DPsW..1T2j",
-            "agave"
-          ],
-          [
-            165664,
-            0,
-            "GFXV..ATuP",
-            "agave"
-          ],
-          [
-            164647,
-            0,
-            "FH9x..ndt6",
-            "agave"
-          ],
-          [
-            163044,
-            0,
-            "7emL..5FN8",
-            "agave"
-          ],
-          [
-            162968,
-            2,
-            "GNZ1..kkVt",
-            "agave"
-          ],
-          [
-            162698,
-            0,
-            "9ted..uXLL",
-            "agave"
-          ],
-          [
-            161874,
-            5,
-            "4udP..mdaj",
-            "agave"
-          ],
-          [
-            159317,
-            100,
-            "MARv..zwVn",
-            "agave"
-          ],
-          [
-            159116,
-            5,
-            "ENVa..VcgB",
-            "agave"
-          ],
-          [
-            158892,
-            0,
-            "Ste1..3u2k",
-            "agave"
-          ],
-          [
-            158048,
-            4,
-            "GA2t..PPsT",
-            "agave"
-          ],
-          [
-            157833,
-            5,
-            "4vqw..srxb",
-            "agave"
-          ],
-          [
-            157435,
-            2,
-            "9GJm..D1Bs",
-            "agave"
-          ],
-          [
-            156272,
-            0,
-            "Lime..WPiq",
-            "agave"
-          ],
-          [
-            155889,
-            0,
-            "53RJ..nfvR",
-            "agave"
-          ],
-          [
-            155505,
-            0,
-            "9141..JwGR",
-            "agave"
-          ],
-          [
-            154824,
-            0,
-            "DPhz..4TPh",
-            "agave"
-          ],
-          [
-            154772,
-            5,
-            "8vyu..ePkE",
-            "agave"
-          ],
-          [
-            153696,
-            5,
-            "Gvt8..PonS",
-            "agave"
-          ],
-          [
-            153230,
+            176230,
             0,
             "Cu4G..n5f2",
             "agave"
           ],
           [
-            153223,
+            174668,
+            5,
+            "PKvG..WxuA",
+            "agave"
+          ],
+          [
+            172975,
+            5,
+            "FN2B..xZDw",
+            "agave"
+          ],
+          [
+            172676,
+            0,
+            "BmMV..wE7D",
+            "agave"
+          ],
+          [
+            172675,
+            5,
+            "Neod..hZNk",
+            "agave"
+          ],
+          [
+            172294,
+            0,
+            "9ymU..zuC1",
+            "agave"
+          ],
+          [
+            172138,
+            5,
+            "jag7..BUUf",
+            "agave"
+          ],
+          [
+            171669,
+            0,
+            "4Yyk..C6wf",
+            "agave"
+          ],
+          [
+            171024,
+            5,
+            "capy..5z7n",
+            "agave"
+          ],
+          [
+            170974,
+            0,
+            "DPms..Qcao",
+            "agave"
+          ],
+          [
+            170828,
+            0,
+            "3iPu..MhCD",
+            "agave"
+          ],
+          [
+            170450,
+            5,
+            "AuBB..bzdA",
+            "agave"
+          ],
+          [
+            169739,
+            0,
+            "Hmq1..cB4n",
+            "agave"
+          ],
+          [
+            169451,
+            5,
+            "punK..feyP",
+            "agave"
+          ],
+          [
+            169122,
+            0,
+            "FLCr..A4U4",
+            "agave"
+          ],
+          [
+            168988,
+            0,
+            "7S9d..m3hm",
+            "agave"
+          ],
+          [
+            168830,
+            5,
+            "QWme..joie",
+            "agave"
+          ],
+          [
+            168582,
+            5,
+            "Ebm1..mXmR",
+            "agave"
+          ],
+          [
+            168009,
+            5,
+            "2wUh..acLc",
+            "agave"
+          ],
+          [
+            167360,
+            5,
+            "7Eg4..qxCy",
+            "agave"
+          ],
+          [
+            167081,
+            5,
+            "9Gko..u25x",
+            "agave"
+          ],
+          [
+            167076,
+            5,
+            "DPsW..1T2j",
+            "agave"
+          ],
+          [
+            166232,
+            0,
+            "GFXV..ATuP",
+            "agave"
+          ],
+          [
+            164681,
+            0,
+            "FH9x..ndt6",
+            "agave"
+          ],
+          [
+            163603,
+            2,
+            "GNZ1..kkVt",
+            "agave"
+          ],
+          [
+            163192,
+            0,
+            "9ted..uXLL",
+            "agave"
+          ],
+          [
+            163070,
+            0,
+            "7emL..5FN8",
+            "agave"
+          ],
+          [
+            162684,
+            5,
+            "4udP..mdaj",
+            "agave"
+          ],
+          [
+            160860,
+            0,
+            "Lime..WPiq",
+            "agave"
+          ],
+          [
+            159656,
+            5,
+            "ENVa..VcgB",
+            "agave"
+          ],
+          [
+            159545,
+            0,
+            "Ste1..3u2k",
+            "agave"
+          ],
+          [
+            158331,
+            5,
+            "4vqw..srxb",
+            "agave"
+          ],
+          [
+            157457,
+            2,
+            "9GJm..D1Bs",
+            "agave"
+          ],
+          [
+            156511,
+            0,
+            "DPhz..4TPh",
+            "agave"
+          ],
+          [
+            156462,
+            0,
+            "53RJ..nfvR",
+            "agave"
+          ],
+          [
+            155119,
+            5,
+            "8vyu..ePkE",
+            "agave"
+          ],
+          [
+            154458,
+            5,
+            "Gvt8..PonS",
+            "agave"
+          ],
+          [
+            153888,
             0,
             "HwcV..aSVC",
             "agave"
           ],
           [
-            152700,
+            153173,
             0,
             "GakA..MEBm",
             "agave"
           ],
           [
-            152262,
+            152834,
             0,
             "Fhks..6bub",
             "agave"
           ],
           [
-            151630,
+            152261,
             5,
             "7K8D..pECh",
             "agave"
           ],
           [
-            151075,
+            151613,
             5,
             "Luna..LXdK",
             "agave"
           ],
           [
-            148639,
+            151108,
+            100,
+            "MARv..zwVn",
+            "agave"
+          ],
+          [
+            148661,
             5,
             "edu1..HRNT",
             "agave"
           ],
           [
-            148507,
+            148527,
             3,
             "Cat8..XvEP",
             "agave"
           ],
           [
-            147349,
-            0,
-            "HcbE..PyAP",
-            "agave"
-          ],
-          [
-            147089,
-            0,
-            "FGts..UiVH",
-            "agave"
-          ],
-          [
-            145819,
-            5,
-            "Efny..Q1SV",
-            "agave"
-          ],
-          [
-            145423,
-            5,
-            "9bb6..bkna",
-            "agave"
-          ],
-          [
-            145415,
-            5,
-            "EJHf..53SV",
-            "agave"
-          ],
-          [
-            144652,
+            148492,
             5,
             "EUiP..ctzd",
             "agave"
           ],
           [
-            144096,
+            147630,
             0,
-            "A7uq..cxtg",
+            "FGts..UiVH",
             "agave"
           ],
           [
-            143851,
+            146401,
             5,
-            "Azc2..PCNN",
+            "Efny..Q1SV",
             "agave"
           ],
           [
-            143749,
+            146025,
             5,
-            "gVot..Enx8",
+            "EJHf..53SV",
             "agave"
           ],
           [
-            143523,
-            0,
-            "HLXk..hZ1t",
-            "agave"
-          ],
-          [
-            143449,
+            145969,
             5,
-            "4ibf..mAob",
+            "9bb6..bkna",
             "agave"
           ],
           [
-            143417,
-            0,
-            "7obi..GvVr",
-            "agave"
-          ],
-          [
-            141460,
-            0,
-            "9gAN..t7mq",
-            "agave"
-          ],
-          [
-            141153,
-            0,
-            "o27r..MU5h",
-            "agave"
-          ],
-          [
-            140227,
-            5,
-            "ErvM..ocnx",
-            "agave"
-          ],
-          [
-            140110,
-            5,
-            "STBR..ukaW",
-            "agave"
-          ],
-          [
-            139220,
-            5,
-            "Gota..zkFX",
-            "agave"
-          ],
-          [
-            138340,
-            5,
-            "8n9Z..GEcE",
-            "agave"
-          ],
-          [
-            138294,
-            8,
-            "HZDt..FSvT",
-            "agave"
-          ],
-          [
-            138177,
-            0,
-            "8xV7..iWpf",
-            "agave"
-          ],
-          [
-            137903,
-            5,
-            "THWf..TD1x",
-            "agave"
-          ],
-          [
-            137704,
-            5,
-            "book..3CNN",
-            "agave"
-          ],
-          [
-            137409,
-            5,
-            "VaCd..7c76",
-            "agave"
-          ],
-          [
-            136986,
-            5,
-            "21wU..2TUB",
-            "agave"
-          ],
-          [
-            136931,
+            145535,
             5,
             "BaHD..vEu4",
             "agave"
           ],
           [
-            136551,
-            5,
-            "nova..wQxz",
+            144727,
+            0,
+            "A7uq..cxtg",
             "agave"
           ],
           [
-            135943,
+            144281,
+            5,
+            "Azc2..PCNN",
+            "agave"
+          ],
+          [
+            144252,
+            0,
+            "9141..JwGR",
+            "agave"
+          ],
+          [
+            144005,
+            5,
+            "4ibf..mAob",
+            "agave"
+          ],
+          [
+            143469,
+            0,
+            "HLXk..hZ1t",
+            "agave"
+          ],
+          [
+            142692,
+            0,
+            "o27r..MU5h",
+            "agave"
+          ],
+          [
+            142011,
+            0,
+            "9gAN..t7mq",
+            "agave"
+          ],
+          [
+            141151,
+            5,
+            "21wU..2TUB",
+            "agave"
+          ],
+          [
+            140843,
+            5,
+            "STBR..ukaW",
+            "agave"
+          ],
+          [
+            140713,
+            5,
+            "ErvM..ocnx",
+            "agave"
+          ],
+          [
+            139679,
+            5,
+            "VaCd..7c76",
+            "agave"
+          ],
+          [
+            139589,
+            5,
+            "Gota..zkFX",
+            "agave"
+          ],
+          [
+            138723,
+            0,
+            "8xV7..iWpf",
+            "agave"
+          ],
+          [
+            138600,
             0,
             "26RG..naxR",
             "agave"
           ],
           [
-            134790,
+            138379,
+            5,
+            "THWf..TD1x",
+            "agave"
+          ],
+          [
+            138361,
+            5,
+            "8n9Z..GEcE",
+            "agave"
+          ],
+          [
+            138311,
+            8,
+            "HZDt..FSvT",
+            "agave"
+          ],
+          [
+            138231,
+            5,
+            "book..3CNN",
+            "agave"
+          ],
+          [
+            138185,
+            5,
+            "gVot..Enx8",
+            "agave"
+          ],
+          [
+            137133,
+            5,
+            "nova..wQxz",
+            "agave"
+          ],
+          [
+            136231,
             0,
             "voEs..Z5vo",
             "agave"
           ],
           [
-            134731,
+            135104,
             5,
             "Carb..Muw2",
             "agave"
           ],
           [
-            134179,
+            134959,
+            0,
+            "7obi..GvVr",
+            "agave"
+          ],
+          [
+            134828,
             0,
             "1oH9..sSqy",
             "agave"
           ],
           [
-            133919,
+            134117,
             0,
             "Ev3g..HfLf",
             "agave"
           ],
           [
-            133543,
+            133558,
             10,
             "B1rs..oiFj",
             "agave"
           ],
           [
-            132920,
+            133427,
             5,
             "76Da..5ir1",
             "agave"
           ],
           [
-            132826,
+            133420,
             5,
             "5daP..KuuZ",
             "agave"
           ],
           [
-            132472,
+            133019,
             0,
             "3QPG..ho8K",
             "agave"
           ],
           [
-            132367,
+            132896,
             0,
             "2ayM..d58z",
             "agave"
           ],
           [
-            131889,
+            132526,
             0,
             "GK9M..pfxC",
             "agave"
           ],
           [
-            130606,
+            131067,
             5,
             "FoXy..5dmB",
             "agave"
           ],
           [
-            129862,
-            5,
-            "Ec37..ahSf",
-            "agave"
-          ],
-          [
-            129424,
-            5,
-            "SLaY..F7xY",
-            "agave"
-          ],
-          [
-            128980,
-            5,
-            "LAKE..VxPV",
-            "agave"
-          ],
-          [
-            128023,
-            5,
-            "phz3..TQk8",
-            "agave"
-          ],
-          [
-            127265,
-            5,
-            "Anod..cmEc",
-            "agave"
-          ],
-          [
-            126968,
-            7,
-            "2Y2o..f2NH",
-            "agave"
-          ],
-          [
-            126542,
-            4,
-            "34yv..pZRs",
-            "agave"
-          ],
-          [
-            126540,
+            130274,
             5,
             "8mu3..rDFo",
             "agave"
           ],
           [
-            126344,
+            129596,
             5,
-            "avnu..UptF",
+            "Ec37..ahSf",
             "agave"
           ],
           [
-            126167,
+            129552,
             5,
-            "ABRE..JLae",
+            "LAKE..VxPV",
             "agave"
           ],
           [
-            125699,
-            0,
-            "oPaL..SeX4",
+            129405,
+            5,
+            "SLaY..F7xY",
             "agave"
           ],
           [
-            125549,
-            0,
-            "8yPi..LTrZ",
+            128560,
+            5,
+            "phz3..TQk8",
             "agave"
           ],
           [
-            125374,
+            128425,
+            5,
+            "Anod..cmEc",
+            "agave"
+          ],
+          [
+            127788,
+            4,
+            "34yv..pZRs",
+            "agave"
+          ],
+          [
+            127325,
             5,
             "CP6m..kHH7",
             "agave"
           ],
           [
-            125028,
+            127227,
+            0,
+            "Mxv1..6ox2",
+            "agave"
+          ],
+          [
+            127073,
+            7,
+            "2Y2o..f2NH",
+            "agave"
+          ],
+          [
+            127048,
             0,
             "4MU6..8Q2Q",
             "agave"
           ],
           [
-            124928,
-            0,
-            "CV7u..Uae9",
-            "agave"
-          ],
-          [
-            123923,
-            0,
-            "AY27..YgCG",
-            "agave"
-          ],
-          [
-            123844,
-            0,
-            "G8hv..9Kk2",
-            "agave"
-          ],
-          [
-            123767,
-            4,
-            "SQDS..i68w",
-            "agave"
-          ],
-          [
-            123603,
+            126898,
             5,
-            "5HSc..mdyG",
+            "avnu..UptF",
             "agave"
           ],
           [
-            123338,
-            0,
-            "pENg..8wzX",
-            "agave"
-          ],
-          [
-            122692,
-            0,
-            "FnAP..pD4v",
-            "agave"
-          ],
-          [
-            122569,
-            0,
-            "BH7a..wDhg",
-            "agave"
-          ],
-          [
-            121661,
+            126527,
             5,
-            "6cvB..rryR",
+            "ABRE..JLae",
             "agave"
           ],
           [
-            121290,
+            125718,
             0,
-            "5K8q..VKVv",
+            "oPaL..SeX4",
             "agave"
           ],
           [
-            120078,
-            0,
-            "ExYX..1wtj",
-            "agave"
-          ],
-          [
-            119947,
-            0,
-            "Nodi..sbFB",
-            "agave"
-          ],
-          [
-            119625,
-            0,
-            "DTwE..1cG3",
-            "agave"
-          ],
-          [
-            119263,
-            0,
-            "644K..J8h7",
-            "agave"
-          ],
-          [
-            118930,
-            5,
-            "3a2o..vWeA",
-            "agave"
-          ],
-          [
-            117963,
-            5,
-            "GW8G..XRz3",
-            "agave"
-          ],
-          [
-            117182,
-            0,
-            "8D8X..123P",
-            "agave"
-          ],
-          [
-            116350,
-            5,
-            "AAAA..621j",
-            "agave"
-          ],
-          [
-            116207,
-            5,
-            "chop..imWa",
-            "agave"
-          ],
-          [
-            115340,
-            5,
-            "EnRc..bh2P",
-            "agave"
-          ],
-          [
-            115287,
+            125661,
             5,
             "777V..v777",
             "agave"
           ],
           [
-            114733,
+            125589,
+            0,
+            "8yPi..LTrZ",
+            "agave"
+          ],
+          [
+            125227,
+            5,
+            "5HSc..mdyG",
+            "agave"
+          ],
+          [
+            124910,
+            1,
+            "GB44..bFJr",
+            "agave"
+          ],
+          [
+            124675,
+            0,
+            "AY27..YgCG",
+            "agave"
+          ],
+          [
+            124308,
+            4,
+            "SQDS..i68w",
+            "agave"
+          ],
+          [
+            124158,
+            0,
+            "8EVa..VDae",
+            "agave"
+          ],
+          [
+            123902,
+            0,
+            "pENg..8wzX",
+            "agave"
+          ],
+          [
+            123862,
+            0,
+            "G8hv..9Kk2",
+            "agave"
+          ],
+          [
+            123216,
+            0,
+            "FnAP..pD4v",
+            "agave"
+          ],
+          [
+            122228,
+            5,
+            "6cvB..rryR",
+            "agave"
+          ],
+          [
+            121307,
+            0,
+            "5K8q..VKVv",
+            "agave"
+          ],
+          [
+            120591,
+            0,
+            "DTwE..1cG3",
+            "agave"
+          ],
+          [
+            120518,
+            0,
+            "Nodi..sbFB",
+            "agave"
+          ],
+          [
+            119987,
+            0,
+            "644K..J8h7",
+            "agave"
+          ],
+          [
+            119516,
+            5,
+            "3a2o..vWeA",
+            "agave"
+          ],
+          [
+            118894,
+            5,
+            "GW8G..XRz3",
+            "agave"
+          ],
+          [
+            117735,
+            0,
+            "8D8X..123P",
+            "agave"
+          ],
+          [
+            116765,
+            5,
+            "chop..imWa",
+            "agave"
+          ],
+          [
+            116364,
+            5,
+            "AAAA..621j",
+            "agave"
+          ],
+          [
+            116148,
+            5,
+            "EnRc..bh2P",
+            "agave"
+          ],
+          [
+            115285,
             5,
             "TAPE..N5D3",
             "agave"
           ],
           [
-            114594,
-            0,
-            "HdQ1..cotn",
-            "agave"
-          ],
-          [
-            114250,
+            114845,
             0,
             "9rwC..8hLa",
             "agave"
           ],
           [
-            114215,
+            114758,
             5,
             "4qvF..hyvu",
             "agave"
           ],
           [
-            113884,
+            114733,
             5,
             "H4QV..Z3sb",
             "agave"
           ],
           [
-            113067,
-            5,
-            "chrt..NPFr",
-            "agave"
-          ],
-          [
-            112872,
+            114612,
             0,
-            "EdGe..4H2x",
+            "HdQ1..cotn",
             "agave"
           ],
           [
-            112545,
-            1,
-            "Lode..65gq",
-            "agave"
-          ],
-          [
-            112290,
-            5,
-            "bXr9..tFh8",
-            "agave"
-          ],
-          [
-            112249,
-            5,
-            "C8ML..Xrhd",
-            "agave"
-          ],
-          [
-            112022,
-            5,
-            "DyDj..gqyY",
-            "agave"
-          ],
-          [
-            111991,
-            5,
-            "CHia..eLAo",
-            "agave"
-          ],
-          [
-            110955,
-            5,
-            "89DX..vYGt",
-            "agave"
-          ],
-          [
-            110863,
-            0,
-            "magi..4oFp",
-            "agave"
-          ],
-          [
-            110845,
-            5,
-            "6AAe..ZxLN",
-            "agave"
-          ],
-          [
-            110422,
-            0,
-            "CSBi..4ueD",
-            "agave"
-          ],
-          [
-            110031,
-            5,
-            "F3sc..Bo6o",
-            "agave"
-          ],
-          [
-            109437,
-            5,
-            "Ha8d..JCxN",
-            "agave"
-          ],
-          [
-            109428,
+            114504,
             5,
             "masv..pSYR",
             "agave"
           ],
           [
-            109243,
+            114500,
+            0,
+            "CV7u..Uae9",
+            "agave"
+          ],
+          [
+            113608,
+            5,
+            "chrt..NPFr",
+            "agave"
+          ],
+          [
+            113133,
+            1,
+            "Lode..65gq",
+            "agave"
+          ],
+          [
+            112864,
+            5,
+            "bXr9..tFh8",
+            "agave"
+          ],
+          [
+            112789,
+            5,
+            "C8ML..Xrhd",
+            "agave"
+          ],
+          [
+            112573,
+            5,
+            "DyDj..gqyY",
+            "agave"
+          ],
+          [
+            112536,
+            5,
+            "CHia..eLAo",
+            "agave"
+          ],
+          [
+            112115,
+            0,
+            "magi..4oFp",
+            "agave"
+          ],
+          [
+            111445,
+            5,
+            "89DX..vYGt",
+            "agave"
+          ],
+          [
+            111442,
+            5,
+            "6AAe..ZxLN",
+            "agave"
+          ],
+          [
+            110439,
+            0,
+            "CSBi..4ueD",
+            "agave"
+          ],
+          [
+            110056,
+            0,
+            "EdGe..4H2x",
+            "agave"
+          ],
+          [
+            109995,
+            5,
+            "Ha8d..JCxN",
+            "agave"
+          ],
+          [
+            109781,
             5,
             "kyvv..ircP",
             "agave"
           ],
           [
-            108927,
+            109486,
             5,
             "bay3..y64H",
             "agave"
           ],
           [
-            108099,
+            108605,
             5,
             "dedx..Ndhk",
             "agave"
           ],
           [
-            107930,
+            108474,
             5,
             "nebu..9CRE",
             "agave"
           ],
           [
-            107236,
+            107741,
             4,
             "G1ju..af4V",
             "agave"
           ],
           [
-            106680,
+            107221,
             5,
             "eyeV..uAKS",
             "agave"
           ],
           [
-            106319,
+            106856,
             5,
             "Luna..rYkv",
             "agave"
           ],
           [
-            103675,
-            0,
-            "mrgn..VwPn",
-            "agave"
-          ],
-          [
-            103621,
+            105679,
             5,
-            "BSGM..zJVd",
+            "F3sc..Bo6o",
             "agave"
           ],
           [
-            103437,
-            0,
-            "5CBk..Ke1B",
-            "agave"
-          ],
-          [
-            103334,
+            104262,
             0,
             "2ZiM..wgKP",
             "agave"
           ],
           [
-            102870,
+            104164,
             5,
-            "FDKb..4LUh",
+            "BSGM..zJVd",
             "agave"
           ],
           [
-            102467,
+            104085,
+            0,
+            "ExYX..1wtj",
+            "agave"
+          ],
+          [
+            104006,
+            0,
+            "5CBk..Ke1B",
+            "agave"
+          ],
+          [
+            103685,
+            0,
+            "mrgn..VwPn",
+            "agave"
+          ],
+          [
+            103040,
             5,
             "EtMS..KvSV",
             "agave"
           ],
           [
-            102247,
-            0,
-            "41Hg..yLDR",
+            102884,
+            5,
+            "FDKb..4LUh",
             "agave"
           ],
           [
-            101854,
+            102438,
             5,
             "LiFi..TvWk",
             "agave"
           ],
           [
-            101817,
+            102362,
             0,
             "D3Df..9xk4",
             "agave"
           ],
           [
-            100884,
+            101455,
             5,
             "mALL..ZNd6",
             "agave"
           ],
           [
-            100314,
-            5,
-            "6n8t..yHfW",
-            "agave"
-          ],
-          [
-            100125,
-            10,
-            "E5Y8..ezbn",
-            "agave"
-          ],
-          [
-            100023,
+            100815,
             0,
             "FSDK..Pf3k",
             "agave"
           ],
           [
-            100018,
-            2,
-            "LNRm..oa1T",
-            "agave"
-          ],
-          [
-            98852,
-            5,
-            "ExCH..zEdN",
-            "agave"
-          ],
-          [
-            98466,
-            5,
-            "Defi..2v9g",
-            "agave"
-          ],
-          [
-            98254,
-            5,
-            "vvvv..eNHx",
-            "agave"
-          ],
-          [
-            98083,
-            5,
-            "axyQ..NYcF",
-            "agave"
-          ],
-          [
-            98047,
-            0,
-            "647e..WA5X",
-            "agave"
-          ],
-          [
-            97981,
-            5,
-            "rapx..hiCy",
-            "agave"
-          ],
-          [
-            97309,
-            0,
-            "Dcoj..8XDw",
-            "agave"
-          ],
-          [
-            97225,
-            5,
-            "6hZL..oeWP",
-            "agave"
-          ],
-          [
-            97208,
-            4,
-            "4EsJ..jcUv",
-            "agave"
-          ],
-          [
-            97151,
-            5,
-            "9FZW..QCM1",
-            "agave"
-          ],
-          [
-            95709,
-            5,
-            "odc2..hpE3",
-            "agave"
-          ],
-          [
-            95628,
-            5,
-            "5XGM..9q8u",
-            "agave"
-          ],
-          [
-            95100,
-            5,
-            "SWiz..sWXU",
-            "agave"
-          ],
-          [
-            95010,
-            5,
-            "76nw..Q857",
-            "agave"
-          ],
-          [
-            93746,
-            3,
-            "2ve7..PyC8",
-            "agave"
-          ],
-          [
-            93704,
-            5,
-            "saga..45aw",
-            "agave"
-          ],
-          [
-            93700,
+            100678,
             5,
             "6osc..88Vf",
             "agave"
           ],
           [
-            93489,
-            4,
-            "H1ky..au3b",
+            100579,
+            2,
+            "LNRm..oa1T",
             "agave"
           ],
           [
-            93406,
+            100328,
+            5,
+            "6n8t..yHfW",
+            "agave"
+          ],
+          [
+            100124,
+            10,
+            "E5Y8..ezbn",
+            "agave"
+          ],
+          [
+            99417,
+            5,
+            "ExCH..zEdN",
+            "agave"
+          ],
+          [
+            99211,
+            5,
+            "Defi..2v9g",
+            "agave"
+          ],
+          [
+            98793,
+            5,
+            "vvvv..eNHx",
+            "agave"
+          ],
+          [
+            98651,
+            5,
+            "axyQ..NYcF",
+            "agave"
+          ],
+          [
+            98599,
+            0,
+            "647e..WA5X",
+            "agave"
+          ],
+          [
+            98518,
+            5,
+            "rapx..hiCy",
+            "agave"
+          ],
+          [
+            97943,
+            0,
+            "Dcoj..8XDw",
+            "agave"
+          ],
+          [
+            97647,
+            5,
+            "9FZW..QCM1",
+            "agave"
+          ],
+          [
+            97332,
+            5,
+            "6hZL..oeWP",
+            "agave"
+          ],
+          [
+            97223,
+            4,
+            "4EsJ..jcUv",
+            "agave"
+          ],
+          [
+            96342,
+            5,
+            "odc2..hpE3",
+            "agave"
+          ],
+          [
+            96169,
+            5,
+            "5XGM..9q8u",
+            "agave"
+          ],
+          [
+            95639,
+            5,
+            "SWiz..sWXU",
+            "agave"
+          ],
+          [
+            95580,
+            5,
+            "76nw..Q857",
+            "agave"
+          ],
+          [
+            94332,
+            5,
+            "saga..45aw",
+            "agave"
+          ],
+          [
+            94315,
+            3,
+            "2ve7..PyC8",
+            "agave"
+          ],
+          [
+            94313,
             5,
             "EATz..nQiV",
             "agave"
           ],
           [
-            93260,
+            94027,
+            4,
+            "H1ky..au3b",
+            "agave"
+          ],
+          [
+            93896,
             0,
             "B8Ju..DF7F",
             "agave"
           ],
           [
-            92462,
+            93001,
             0,
             "7miZ..btvZ",
             "agave"
           ],
           [
-            92442,
+            92983,
+            0,
+            "3jkJ..Zhkk",
+            "agave"
+          ],
+          [
+            92820,
             5,
             "vahV..jtGt",
             "agave"
           ],
           [
-            92275,
+            92814,
             5,
             "hnhx..ArSu",
             "agave"
           ],
           [
-            92090,
-            5,
-            "DCKY..qDxU",
-            "agave"
-          ],
-          [
-            92026,
+            92675,
             5,
             "hxVj..uDow",
             "agave"
           ],
           [
-            91621,
+            92630,
+            5,
+            "DCKY..qDxU",
+            "agave"
+          ],
+          [
+            92160,
             5,
             "4269..mQmh",
             "agave"
           ],
           [
-            91483,
+            91948,
             5,
             "GdVB..SXm9",
             "agave"
           ],
           [
-            91161,
+            91698,
             5,
             "dstq..fuPd",
             "agave"
           ],
           [
-            91113,
+            91508,
             5,
             "94Eh..R35z",
             "agave"
           ],
           [
-            90547,
+            91183,
             0,
             "77i1..D6Qe",
             "agave"
           ],
           [
-            89302,
+            89987,
+            5,
+            "9KgZ..2gqa",
+            "agave"
+          ],
+          [
+            89835,
             5,
             "21oU..yyrG",
+            "agave"
+          ],
+          [
+            89313,
+            5,
+            "goJi..EBXb",
             "agave"
           ],
           [
             89156,
             100,
             "drXs..xCFt",
-            "agave"
+            "firedancer"
           ],
           [
-            88776,
-            5,
-            "9KgZ..2gqa",
-            "agave"
-          ],
-          [
-            88733,
-            5,
-            "goJi..EBXb",
-            "agave"
-          ],
-          [
-            88449,
+            89011,
             5,
             "Abac..FnDF",
             "agave"
           ],
           [
-            88101,
+            88113,
             7,
             "9RXD..9dxS",
             "agave"
           ],
           [
-            87461,
+            87998,
             5,
             "vanF..sZ4K",
             "agave"
           ],
           [
-            86916,
-            0,
-            "68Lq..WEVV",
-            "agave"
-          ],
-          [
-            86366,
+            86937,
             5,
             "MFLK..dFXB",
             "agave"
           ],
           [
-            86252,
+            86928,
+            0,
+            "68Lq..WEVV",
+            "agave"
+          ],
+          [
+            86262,
             5,
             "9YQX..UStz",
             "agave"
           ],
           [
-            85075,
-            0,
-            "8EVa..VDae",
-            "agave"
-          ],
-          [
-            84949,
+            84962,
             4,
             "6TBd..JsE8",
             "agave"
           ],
           [
-            84232,
+            84552,
+            5,
+            "Gaxx..C2Xi",
+            "agave"
+          ],
+          [
+            84258,
+            5,
+            "mesh..PqPY",
+            "agave"
+          ],
+          [
+            84241,
             5,
             "5afR..f574",
             "agave"
           ],
           [
-            84015,
+            82865,
             5,
-            "Gaxx..C2Xi",
+            "HYUU..FXpu",
             "agave"
           ],
           [
@@ -3448,153 +3442,129 @@
             "agave"
           ],
           [
-            82332,
-            5,
-            "mesh..PqPY",
-            "agave"
-          ],
-          [
-            82304,
-            5,
-            "HYUU..FXpu",
-            "agave"
-          ],
-          [
-            81578,
-            0,
-            "5DnW..2prJ",
-            "agave"
-          ],
-          [
-            81359,
+            81915,
             0,
             "4Q1k..iJdv",
             "agave"
           ],
           [
-            80953,
+            81573,
+            0,
+            "5DnW..2prJ",
+            "agave"
+          ],
+          [
+            81494,
             5,
             "R2D2..UWNj",
             "agave"
           ],
           [
-            79789,
+            80534,
+            4,
+            "GA2t..PPsT",
+            "agave"
+          ],
+          [
+            80326,
             5,
             "Lua2..f6tJ",
             "agave"
           ],
           [
-            79661,
+            80226,
             5,
             "2ZP7..VPa5",
             "agave"
           ],
           [
-            78646,
-            0,
-            "Epic..7MQD",
-            "agave"
-          ],
-          [
-            78500,
+            79056,
             5,
             "FzUN..AmMk",
             "agave"
           ],
           [
-            77662,
-            5,
-            "CtzN..dSKb",
+            78614,
+            0,
+            "Epic..7MQD",
             "agave"
           ],
           [
-            77653,
+            78243,
             5,
             "Sa1H..JsCz",
             "agave"
           ],
           [
-            77568,
+            78181,
             5,
-            "sT34..JpYX",
+            "CtzN..dSKb",
             "agave"
           ],
           [
-            77219,
+            77855,
             5,
             "myth..vY7w",
             "agave"
           ],
           [
-            76166,
-            5,
-            "4m1P..w7Xx",
-            "agave"
-          ],
-          [
-            75921,
-            5,
-            "3xjf..f9xE",
-            "agave"
-          ],
-          [
-            75200,
+            75761,
             5,
             "kawi..DADf",
             "agave"
           ],
           [
-            74892,
-            0,
-            "D7Wo..ropd",
-            "agave"
-          ],
-          [
-            74672,
+            75210,
             5,
             "kaos..5NwA",
             "agave"
           ],
           [
-            74489,
+            75086,
             5,
             "YE11..vKQH",
             "agave"
           ],
           [
-            74346,
+            74932,
+            0,
+            "D7Wo..ropd",
+            "agave"
+          ],
+          [
+            74912,
             5,
             "pine..vxcX",
             "agave"
           ],
           [
-            73091,
+            73647,
             5,
             "1Lin..apyR",
             "agave"
           ],
           [
-            72784,
+            73324,
             5,
             "B48p..q4iv",
             "agave"
           ],
           [
-            72446,
+            72987,
             5,
             "GZgV..Jesa",
             "agave"
           ],
           [
-            72231,
-            5,
-            "DKeL..7TqE",
+            72464,
+            0,
+            "HcbE..PyAP",
             "agave"
           ],
           [
-            72198,
-            0,
-            "EogK..AMpK",
+            72241,
+            5,
+            "DKeL..7TqE",
             "agave"
           ],
           [
@@ -3604,75 +3574,93 @@
             "agave"
           ],
           [
-            70841,
-            0,
-            "3jkJ..Zhkk",
-            "agave"
-          ],
-          [
-            70641,
+            70650,
             0,
             "5Syh..QmYK",
             "agave"
           ],
           [
-            70166,
+            70290,
             5,
             "Vau1..HrW9",
             "agave"
           ],
           [
-            69100,
+            69130,
             0,
             "D4mL..U9Fz",
             "agave"
           ],
           [
-            68095,
-            0,
-            "Gmmj..zB9Q",
-            "agave"
-          ],
-          [
-            67887,
-            5,
-            "4QQq..tjQU",
-            "agave"
-          ],
-          [
-            67767,
+            68334,
             5,
             "fuyu..HpVD",
             "agave"
           ],
           [
-            67107,
+            68103,
+            0,
+            "Gmmj..zB9Q",
+            "agave"
+          ],
+          [
+            67671,
             5,
             "G1EA..3akg",
             "agave"
           ],
           [
-            66899,
+            67577,
+            5,
+            "4QQq..tjQU",
+            "agave"
+          ],
+          [
+            67477,
             5,
             "nate..Kjn1",
             "agave"
           ],
           [
-            66065,
+            67428,
+            5,
+            "sT34..JpYX",
+            "agave"
+          ],
+          [
+            66634,
             5,
             "adre..3Drz",
             "agave"
           ],
           [
-            63708,
+            64268,
             5,
             "vnd1..nMke",
             "agave"
           ],
           [
-            61359,
+            63193,
+            0,
+            "DhNX..2ZWV",
+            "agave"
+          ],
+          [
+            61366,
             7,
             "DkZe..b4UV",
+            "agave"
+          ],
+          [
+            61277,
+            5,
+            "b1ue..Ex8p",
+            "agave"
+          ],
+          [
+            60865,
+            5,
+            "te1e..oi3K",
             "agave"
           ],
           [
@@ -3682,75 +3670,75 @@
             "agave"
           ],
           [
-            60704,
-            5,
-            "b1ue..Ex8p",
-            "agave"
-          ],
-          [
-            60293,
-            5,
-            "te1e..oi3K",
-            "agave"
-          ],
-          [
-            59469,
+            60032,
             5,
             "1i1y..JePP",
             "agave"
           ],
           [
-            59342,
+            59351,
             10,
             "9BSZ..nBvz",
             "agave"
           ],
           [
-            59301,
+            59308,
             10,
             "95Kg..N5PL",
             "agave"
           ],
           [
-            59290,
+            59297,
             10,
             "BRrg..cF9q",
             "agave"
           ],
           [
-            59217,
+            59226,
             10,
             "FWwn..poUp",
             "agave"
           ],
           [
-            59214,
+            59225,
             10,
             "BjRE..Vc2e",
             "agave"
           ],
           [
-            59069,
+            59106,
+            5,
+            "roYL..k77r",
+            "agave"
+          ],
+          [
+            59077,
             10,
             "2zxo..sCaN",
             "agave"
           ],
           [
-            58950,
+            58958,
             10,
             "6Csc..2T7G",
             "agave"
           ],
           [
-            58684,
+            58694,
             0,
             "CzGL..H89M",
             "agave"
           ],
           [
-            58542,
+            58392,
             5,
-            "roYL..k77r",
+            "jntr..2pXf",
+            "agave"
+          ],
+          [
+            58303,
+            5,
+            "chdv..HPNb",
             "agave"
           ],
           [
@@ -3760,7 +3748,7 @@
             "agave"
           ],
           [
-            58203,
+            58210,
             10,
             "5cJy..bgtr",
             "agave"
@@ -3772,87 +3760,99 @@
             "agave"
           ],
           [
-            58105,
+            58112,
             10,
             "6zzA..N37Q",
             "agave"
           ],
           [
-            57828,
-            5,
-            "jntr..2pXf",
-            "agave"
-          ],
-          [
-            57740,
-            5,
-            "chdv..HPNb",
-            "agave"
-          ],
-          [
-            57103,
-            10,
-            "ASif..M4Uf",
-            "agave"
-          ],
-          [
-            56950,
-            0,
-            "Fgit..3rTJ",
-            "agave"
-          ],
-          [
-            56923,
+            57487,
             5,
             "STev..ufwb",
             "agave"
           ],
           [
-            55897,
+            57120,
+            0,
+            "Fgit..3rTJ",
+            "agave"
+          ],
+          [
+            57112,
+            10,
+            "ASif..M4Uf",
+            "agave"
+          ],
+          [
+            56118,
+            0,
+            "BH7a..wDhg",
+            "agave"
+          ],
+          [
+            55904,
             0,
             "6W8y..3d4v",
             "agave"
           ],
           [
-            54410,
+            54417,
             0,
             "6frB..WeWV",
             "agave"
           ],
           [
-            53729,
+            54342,
             0,
             "mNyQ..ZaUr",
             "agave"
           ],
           [
-            53029,
+            54064,
+            0,
+            "EogK..AMpK",
+            "agave"
+          ],
+          [
+            53278,
             0,
             "DeEp..TpL5",
             "agave"
           ],
           [
-            52227,
+            52161,
             5,
             "B6nD..2bXv",
             "agave"
           ],
           [
-            49629,
+            50192,
             5,
             "SFun..1Gow",
             "agave"
           ],
           [
-            49525,
+            49519,
             90,
             "Smit..DghV",
             "agave"
           ],
           [
-            49402,
+            49297,
+            0,
+            "D4Em..LdcZ",
+            "agave"
+          ],
+          [
+            49222,
             5,
             "FXcZ..n655",
+            "agave"
+          ],
+          [
+            48177,
+            5,
+            "vxvo..FiDD",
             "agave"
           ],
           [
@@ -3862,7 +3862,7 @@
             "agave"
           ],
           [
-            47119,
+            47127,
             3,
             "VoUV..2i6K",
             "agave"
@@ -3874,55 +3874,37 @@
             "agave"
           ],
           [
-            41403,
+            42332,
+            0,
+            "41Hg..yLDR",
+            "agave"
+          ],
+          [
+            41408,
             0,
             "59k9..bj8x",
             "agave"
           ],
           [
-            41093,
-            5,
-            "vxvo..FiDD",
-            "agave"
-          ],
-          [
-            40981,
-            0,
-            "DhNX..2ZWV",
-            "agave"
-          ],
-          [
-            40765,
+            41328,
             5,
             "9NZ1..SAKr",
             "agave"
           ],
           [
-            40683,
+            41245,
             4,
             "Aaom..jT4V",
             "agave"
           ],
           [
-            40066,
-            0,
-            "6SF5..LLPX",
-            "agave"
-          ],
-          [
-            37612,
-            0,
-            "D4Em..LdcZ",
-            "agave"
-          ],
-          [
-            37269,
+            37295,
             0,
             "BULK..ZmB2",
             "agave"
           ],
           [
-            37251,
+            37256,
             5,
             "6yg4..B6wT",
             "agave"
@@ -3934,45 +3916,57 @@
             "agave"
           ],
           [
-            31576,
+            31641,
             0,
             "H1Sz..tXnD",
             "agave"
           ],
           [
-            31124,
-            0,
-            "A11p..KtS5",
-            "agave"
-          ],
-          [
-            30256,
+            30258,
             0,
             "SyNd..evLH",
             "agave"
           ],
           [
-            30091,
+            30096,
             8,
             "Gar9..BQKS",
             "agave"
           ],
           [
-            29631,
+            29635,
             10,
             "7qTw..jK9d",
             "agave"
           ],
           [
-            27738,
+            27742,
             3,
             "9J7a..sv8a",
             "agave"
           ],
           [
-            24964,
+            27646,
+            0,
+            "A11p..KtS5",
+            "agave"
+          ],
+          [
+            25149,
+            5,
+            "4m1P..w7Xx",
+            "agave"
+          ],
+          [
+            24961,
             99,
             "Qodi..YfPi",
+            "agave"
+          ],
+          [
+            24914,
+            5,
+            "3xjf..f9xE",
             "agave"
           ],
           [
@@ -3988,33 +3982,39 @@
             "agave"
           ],
           [
-            23190,
+            23194,
             5,
             "9QFv..SsZ1",
             "agave"
           ],
           [
-            20616,
+            20620,
             0,
             "Fe5z..4iiX",
             "agave"
           ],
           [
-            15774,
+            18019,
+            0,
+            "6SF5..LLPX",
+            "agave"
+          ],
+          [
+            18006,
+            7,
+            "AX6v..YGC8",
+            "agave"
+          ],
+          [
+            15775,
             5,
             "dzuf..j36Y",
             "agave"
           ],
           [
-            15475,
+            15477,
             0,
             "Frkd..z9uk",
-            "agave"
-          ],
-          [
-            14074,
-            0,
-            "EwgQ..1dUS",
             "agave"
           ],
           [
@@ -4024,87 +4024,87 @@
             "agave"
           ],
           [
+            13841,
+            0,
+            "EwgQ..1dUS",
+            "agave"
+          ],
+          [
             13048,
             100,
             "Czmq..SPAc",
             "agave"
           ],
           [
-            12333,
+            12335,
             2,
             "8nsh..3oUV",
             "agave"
           ],
           [
-            11950,
-            0,
-            "DzPT..DAGR",
-            "agave"
-          ],
-          [
-            11875,
+            11878,
             5,
             "FXRu..c2NU",
             "agave"
           ],
           [
-            11577,
+            11800,
+            0,
+            "DzPT..DAGR",
+            "agave"
+          ],
+          [
+            11585,
             6,
             "BfxZ..rd8C",
             "agave"
           ],
           [
-            11439,
+            11440,
             6,
             "9nty..sExn",
             "agave"
           ],
           [
-            11405,
+            11403,
             8,
             "ARf5..EmKT",
             "agave"
           ],
           [
-            10220,
-            0,
-            "FWDV..Uyvm",
-            "agave"
-          ],
-          [
-            10130,
+            11165,
             0,
             "KEST..Nje9",
             "agave"
           ],
           [
-            9765,
+            10221,
+            0,
+            "FWDV..Uyvm",
+            "agave"
+          ],
+          [
+            9767,
             3,
             "HwYT..16W7",
             "agave"
           ],
           [
             9387,
-            100,
+            0,
             "5AC6..v1xU",
             "agave"
           ],
           [
-            9217,
+            9218,
             2,
             "8tjR..EiQW",
             "agave"
           ],
           [
-            7112,
+            7100,
             100,
             "TRAM..NsEq",
-            "agave"
-          ],
-          [
-            6761,
-            7,
-            "AX6v..YGC8",
             "agave"
           ],
           [
@@ -4112,12 +4112,6 @@
             7,
             "6jf9..zPYc",
             "agave"
-          ],
-          [
-            1518,
-            10,
-            "BzgT..V2Jd",
-            "firedancer"
           ],
           [
             762,
@@ -4135,12 +4129,6 @@
             659,
             5,
             "fVot..BazH",
-            "agave"
-          ],
-          [
-            537,
-            10,
-            "xBLp..BwmC",
             "agave"
           ],
           [
@@ -4168,16 +4156,16 @@
             "firedancer"
           ],
           [
-            1,
+            2,
             100,
-            "GdFa..3pDu",
-            "firedancer"
+            "DcxQ..4rps",
+            "agave"
           ],
           [
             1,
             100,
-            "DcxQ..4rps",
-            "agave"
+            "GdFa..3pDu",
+            "firedancer"
           ],
           [
             1,
@@ -4187,26 +4175,26 @@
           ]
         ],
         "commission_histogram": {
-          "0%": 209,
+          "0%": 210,
           "1-5%": 305,
-          "6-10%": 57,
-          ">10%": 68
+          "6-10%": 55,
+          ">10%": 67
         },
-        "weighted_mean_commission_pct": 26.6,
+        "weighted_mean_commission_pct": 26.67,
         "client_stake_split_pct": {
-          "agave": 99.8,
-          "firedancer": 0.2
+          "agave": 99.2,
+          "firedancer": 0.8
         }
       },
       "error": null,
-      "fetched_at": "2026-12-07T11:27:44Z"
+      "fetched_at": "2026-12-08T00:39:38Z"
     },
     "supply": {
       "ok": true,
       "data": {
-        "total_supply_sol": 638831349,
-        "circulating_supply_sol": 593756472,
-        "non_circulating_supply_sol": 45074877,
+        "total_supply_sol": 638892051,
+        "circulating_supply_sol": 593811443,
+        "non_circulating_supply_sol": 45080608,
         "fees": {
           "error": "block sample unavailable: getBlock: Transaction version (1) is not supported by the requesting client. Please try the request again with the following configuration parameter: \"maxSupportedTransactionVersion\": 1 (code -32015)"
         },
@@ -4217,203 +4205,203 @@
           {
             "label": "USDC mint",
             "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
-            "last_activity_unix": 1796642864,
+            "last_activity_unix": 1796690378,
             "seconds_since_activity": 0
           },
           {
             "label": "Jupiter v6",
             "address": "JUP6LkbZbjS1jKKwapdHNy74zcZ3tLUZoi5QNyVTaV4",
-            "last_activity_unix": 1796642865,
+            "last_activity_unix": 1796690378,
             "seconds_since_activity": 0
           }
         ]
       },
       "error": null,
-      "fetched_at": "2026-12-07T11:27:45Z"
+      "fetched_at": "2026-12-08T00:39:39Z"
     },
     "defillama": {
       "ok": true,
       "data": {
-        "tvl_usd": 4191176948,
-        "tvl_change_24h_pct": 5.05,
-        "tvl_change_7d_pct": -8.65,
+        "tvl_usd": 4129775908,
+        "tvl_change_24h_pct": 2.34,
+        "tvl_change_7d_pct": -10.95,
         "tvl_series": [
           {
             "date": 1794096000,
-            "tvl_usd": 5181957044
+            "tvl_usd": 5235010071
           },
           {
             "date": 1794182400,
-            "tvl_usd": 5094629624
+            "tvl_usd": 5147339476
           },
           {
             "date": 1794268800,
-            "tvl_usd": 5053655573
+            "tvl_usd": 5106194602
           },
           {
             "date": 1794355200,
-            "tvl_usd": 5029553547
+            "tvl_usd": 5082008370
           },
           {
             "date": 1794441600,
-            "tvl_usd": 5035755485
+            "tvl_usd": 5088169491
           },
           {
             "date": 1794528000,
-            "tvl_usd": 4999238530
+            "tvl_usd": 5049473022
           },
           {
             "date": 1794614400,
-            "tvl_usd": 4852812176
+            "tvl_usd": 4902473381
           },
           {
             "date": 1794700800,
-            "tvl_usd": 4623139657
+            "tvl_usd": 4672528810
           },
           {
             "date": 1794787200,
-            "tvl_usd": 4685268757
+            "tvl_usd": 4734210139
           },
           {
             "date": 1794873600,
-            "tvl_usd": 4708934090
+            "tvl_usd": 4757853094
           },
           {
             "date": 1794960000,
-            "tvl_usd": 4798097699
+            "tvl_usd": 4846938233
           },
           {
             "date": 1795046400,
-            "tvl_usd": 4712691622
+            "tvl_usd": 4761419722
           },
           {
             "date": 1795132800,
-            "tvl_usd": 4711002707
+            "tvl_usd": 4759707161
           },
           {
             "date": 1795219200,
-            "tvl_usd": 4549711530
+            "tvl_usd": 4598279638
           },
           {
             "date": 1795305600,
-            "tvl_usd": 4595209180
+            "tvl_usd": 4643357456
           },
           {
             "date": 1795392000,
-            "tvl_usd": 4617460710
+            "tvl_usd": 4665621209
           },
           {
             "date": 1795478400,
-            "tvl_usd": 4634693799
+            "tvl_usd": 4682845189
           },
           {
             "date": 1795564800,
-            "tvl_usd": 4521957343
+            "tvl_usd": 4568904667
           },
           {
             "date": 1795651200,
-            "tvl_usd": 4581417778
+            "tvl_usd": 4628397595
           },
           {
             "date": 1795737600,
-            "tvl_usd": 4627855068
+            "tvl_usd": 4674862697
           },
           {
             "date": 1795824000,
-            "tvl_usd": 4611531778
+            "tvl_usd": 4660799060
           },
           {
             "date": 1795910400,
-            "tvl_usd": 4544997168
+            "tvl_usd": 4594268700
           },
           {
             "date": 1795996800,
-            "tvl_usd": 4588085507
+            "tvl_usd": 4637371135
           },
           {
             "date": 1796083200,
-            "tvl_usd": 4638708213
+            "tvl_usd": 4687110847
           },
           {
             "date": 1796169600,
-            "tvl_usd": 4654670057
+            "tvl_usd": 4702317349
           },
           {
             "date": 1796256000,
-            "tvl_usd": 4617833514
+            "tvl_usd": 4665474290
           },
           {
             "date": 1796342400,
-            "tvl_usd": 4444578278
+            "tvl_usd": 4490234607
           },
           {
             "date": 1796428800,
-            "tvl_usd": 3956033217
+            "tvl_usd": 4002211372
           },
           {
             "date": 1796515200,
-            "tvl_usd": 3989844086
+            "tvl_usd": 4035415718
           },
           {
             "date": 1796601600,
-            "tvl_usd": 4191176948
+            "tvl_usd": 4129775908
           }
         ],
-        "stablecoin_supply_usd": 12350326255,
-        "dex_volume_24h_usd": 1201280825.4500003,
-        "dex_volume_7d_usd": 12037323970.63,
-        "dex_volume_change_24h_pct": -46.12,
+        "stablecoin_supply_usd": 12948127160,
+        "dex_volume_24h_usd": 1330792051.3200002,
+        "dex_volume_7d_usd": 11380440557,
+        "dex_volume_change_24h_pct": 10.78,
         "network_fees_24h_usd": 281893,
-        "jito_tips_24h_usd": 83985,
-        "rev_24h_usd": 365878,
+        "jito_tips_24h_usd": 90110,
+        "rev_24h_usd": 372003,
         "rev_includes_tips": true,
-        "app_fees_24h_usd": 5721340.87,
-        "rwa_tvl_usd": 242067320,
+        "app_fees_24h_usd": 5658854.629999998,
+        "rwa_tvl_usd": 241985991,
         "rwa_protocol_count": 10,
         "rwa_top": [
           {
             "name": "Huma",
-            "tvl_usd": 233003663
-          },
-          {
-            "name": "International Stable Currency",
-            "tvl_usd": 2406168
+            "tvl_usd": 234002350
           },
           {
             "name": "Mansory",
-            "tvl_usd": 2215850
+            "tvl_usd": 2194714
           },
           {
             "name": "Exceed Finance exUSDC",
-            "tvl_usd": 1895095
+            "tvl_usd": 1895795
+          },
+          {
+            "name": "International Stable Currency",
+            "tvl_usd": 1344675
           },
           {
             "name": "Byzanlink RWA Markets",
-            "tvl_usd": 961770
+            "tvl_usd": 961909
           }
         ]
       },
       "error": null,
-      "fetched_at": "2026-12-07T11:27:36Z"
+      "fetched_at": "2026-12-08T00:39:27Z"
     },
     "price": {
       "ok": true,
       "data": {
-        "price_usd": 62.09,
-        "market_cap_usd": 36860476361,
+        "price_usd": 59.23,
+        "market_cap_usd": 35176855786,
         "market_cap_rank": 7,
-        "volume_24h_usd": 4549839704,
-        "change_24h_pct": 3.64581,
-        "change_7d_pct": -12.6879,
+        "volume_24h_usd": 4208297693,
+        "change_24h_pct": -3.15494,
+        "change_7d_pct": -17.6784,
         "ath_usd": 293.31,
-        "from_ath_pct": -78.83304,
+        "from_ath_pct": -79.80738,
         "price_source": "coingecko",
-        "jupiter_price_usd": 62.10486442301527,
-        "price_divergence_pct": 0.024,
+        "jupiter_price_usd": 59.13020814274422,
+        "price_divergence_pct": 0.168,
         "price_sources_agree": true
       },
       "error": null,
-      "fetched_at": "2026-12-07T11:27:33Z"
+      "fetched_at": "2026-12-08T00:39:26Z"
     },
     "news": {
       "ok": true,
@@ -4549,13 +4537,13 @@
         ]
       },
       "error": null,
-      "fetched_at": "2026-12-07T11:27:39Z"
+      "fetched_at": "2026-12-08T00:39:32Z"
     },
     "solana_com": {
       "ok": false,
       "data": null,
       "error": "HTTP 429 (https://solana.com/data)",
-      "fetched_at": "2026-12-07T11:27:37Z"
+      "fetched_at": "2026-12-08T00:39:30Z"
     },
     "dune": {
       "ok": true,
@@ -4564,7 +4552,7 @@
         "note": "set DUNE_API_KEY and add dune_query_ids to config.json to enrich the report with Dune dashboard data"
       },
       "error": null,
-      "fetched_at": "2026-12-07T11:27:33Z"
+      "fetched_at": "2026-12-08T00:39:26Z"
     }
   },
   "anomalies": {
@@ -4577,13 +4565,6 @@
       }
     ],
     "log": [
-      {
-        "seen_at": "2026-12-04T08:57:38Z",
-        "kind": "rule",
-        "severity": "warning",
-        "metric": "sources.solana_com",
-        "message": "data source 'solana_com' failed this run"
-      },
       {
         "seen_at": "2026-12-04T17:40:46Z",
         "kind": "statistical",
@@ -4743,20 +4724,19 @@
         "severity": "warning",
         "metric": "sources.solana_com",
         "message": "data source 'solana_com' failed this run"
+      },
+      {
+        "seen_at": "2026-12-08T00:39:39Z",
+        "kind": "rule",
+        "severity": "warning",
+        "metric": "sources.solana_com",
+        "message": "data source 'solana_com' failed this run"
       }
     ],
     "armed": true
   },
   "series": {
     "network.tps_true": [
-      [
-        "2026-11-30T02:13:30Z",
-        1832.3
-      ],
-      [
-        "2026-11-30T11:33:26Z",
-        1284.7
-      ],
       [
         "2026-12-01T00:20:43Z",
         2031.9
@@ -4816,17 +4796,13 @@
       [
         "2026-12-07T11:27:45Z",
         1073.2
+      ],
+      [
+        "2026-12-08T00:39:39Z",
+        1976.6
       ]
     ],
     "price.price_usd": [
-      [
-        "2026-11-30T02:13:30Z",
-        71.07
-      ],
-      [
-        "2026-11-30T11:33:26Z",
-        71.48
-      ],
       [
         "2026-12-01T00:20:43Z",
         72.23
@@ -4886,17 +4862,13 @@
       [
         "2026-12-07T11:27:45Z",
         62.09
+      ],
+      [
+        "2026-12-08T00:39:39Z",
+        59.23
       ]
     ],
     "validators.delinquent_stake_pct": [
-      [
-        "2026-11-30T02:13:30Z",
-        0.03
-      ],
-      [
-        "2026-11-30T11:33:26Z",
-        0.48
-      ],
       [
         "2026-12-01T00:20:43Z",
         0.13
@@ -4956,6 +4928,10 @@
       [
         "2026-12-07T11:27:45Z",
         0.05
+      ],
+      [
+        "2026-12-08T00:39:39Z",
+        0.04
       ]
     ]
   }

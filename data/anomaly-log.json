@@ -1,19 +1,5 @@
 [
  {
-  "seen_at": "2026-11-24T22:50:05Z",
-  "kind": "rule",
-  "severity": "warning",
-  "metric": "sources.solana_com",
-  "message": "data source 'solana_com' failed this run"
- },
- {
-  "seen_at": "2026-11-25T05:08:05Z",
-  "kind": "rule",
-  "severity": "warning",
-  "metric": "sources.solana_com",
-  "message": "data source 'solana_com' failed this run"
- },
- {
   "seen_at": "2026-11-25T15:31:12Z",
   "kind": "rule",
   "severity": "warning",
@@ -406,6 +392,23 @@
  },
  {
   "seen_at": "2026-12-08T22:30:03Z",
+  "kind": "rule",
+  "severity": "warning",
+  "metric": "sources.solana_com",
+  "message": "data source 'solana_com' failed this run"
+ },
+ {
+  "seen_at": "2026-12-09T06:59:02Z",
+  "kind": "statistical",
+  "severity": "alert",
+  "metric": "validators.delinquent_stake_pct",
+  "message": "delinquent stake is 5.2 standard deviations above its recent mean (0.26 vs 0.07375)",
+  "value": 0.26,
+  "baseline_mean": 0.0737,
+  "z_score": 5.24
+ },
+ {
+  "seen_at": "2026-12-09T06:59:02Z",
   "kind": "rule",
   "severity": "warning",
   "metric": "sources.solana_com",

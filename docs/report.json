@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T22:06:19Z",
+  "generated_at": "2026-12-10T10:21:04Z",
   "generator": "heliostat 0.1.0",
   "refresh_interval_minutes": 15,
   "rpc_endpoint": "https://api.mainnet-beta.solana.com",
@@ -21,145 +21,145 @@
           "ok": true,
           "detail": "ok"
         },
-        "slot": 479558387,
-        "block_height": 457566428,
-        "block_time_unix": 1796853967,
+        "slot": 479763870,
+        "block_height": 457771794,
+        "block_time_unix": 1796898052,
         "epoch": 1110,
-        "epoch_progress_pct": 8.89,
-        "epoch_slot_index": 38390,
+        "epoch_progress_pct": 56.45,
+        "epoch_slot_index": 243872,
         "epoch_slots_total": 432000,
-        "epoch_remaining_hours": 23.4,
+        "epoch_remaining_hours": 11.2,
         "tps_series": [
           [
             29,
-            2857.7
+            898.1
           ],
           [
             28,
-            2993.0
+            1275.4
           ],
           [
             27,
-            2335.4
+            1165.1
           ],
           [
             26,
-            2431.2
+            1057.2
           ],
           [
             25,
-            3441.0
+            1024.2
           ],
           [
             24,
-            4810.1
+            985.8
           ],
           [
             23,
-            4311.5
+            1111.2
           ],
           [
             22,
-            3386.4
+            999.1
           ],
           [
             21,
-            2774.2
+            888.7
           ],
           [
             20,
-            2598.5
+            1113.8
           ],
           [
             19,
-            2901.4
+            1131.6
           ],
           [
             18,
-            2684.3
+            1056.4
           ],
           [
             17,
-            2819.3
+            1202.0
           ],
           [
             16,
-            2354.5
+            1073.2
           ],
           [
             15,
-            1885.5
+            1160.5
           ],
           [
             14,
-            2105.4
+            1154.6
           ],
           [
             13,
-            2096.1
+            1144.5
           ],
           [
             12,
-            2225.6
+            1014.9
           ],
           [
             11,
-            2076.1
+            1270.7
           ],
           [
             10,
-            2069.9
+            1253.7
           ],
           [
             9,
-            2143.6
+            1338.4
           ],
           [
             8,
-            1839.2
+            1359.8
           ],
           [
             7,
-            1404.9
+            1331.6
           ],
           [
             6,
-            1739.0
+            1625.6
           ],
           [
             5,
-            1908.1
+            1882.1
           ],
           [
             4,
-            1525.6
+            1715.9
           ],
           [
             3,
-            1531.4
+            1731.8
           ],
           [
             2,
-            1481.7
+            1371.5
           ],
           [
             1,
-            1393.7
+            1367.3
           ],
           [
             0,
-            1452.2
+            1290.3
           ]
         ],
-        "tps_total": 2385.9,
-        "tps_true": 2385.9,
-        "tps_total_peak": 4810.1,
-        "tps_true_peak": 4810.1,
+        "tps_total": 1233.2,
+        "tps_true": 1233.2,
+        "tps_total_peak": 1882.1,
+        "tps_true_peak": 1882.1,
         "mean_slot_time_secs": 0.214,
         "sample_window_minutes": 30
       },
       "error": null,
-      "fetched_at": "2026-12-09T22:06:09Z"
+      "fetched_at": "2026-12-10T10:20:54Z"
     },
     "validators": {
       "ok": true,
@@ -600,13 +600,13 @@
           [
             2500001,
             100,
-            "33hu..BTRQ",
+            "BU3Z..rm4F",
             "agave"
           ],
           [
             2500001,
             100,
-            "BU3Z..rm4F",
+            "33hu..BTRQ",
             "agave"
           ],
           [
@@ -828,13 +828,13 @@
           [
             1324632,
             100,
-            "priv..mUyL",
+            "Eqwa..Pyh4",
             "agave"
           ],
           [
             1324632,
             100,
-            "Eqwa..Pyh4",
+            "priv..mUyL",
             "agave"
           ],
           [
@@ -2602,12 +2602,6 @@
             "agave"
           ],
           [
-            132304,
-            5,
-            "STBR..ukaW",
-            "agave"
-          ],
-          [
             132158,
             0,
             "8xV7..iWpf",
@@ -2659,6 +2653,12 @@
             129231,
             5,
             "SLaY..F7xY",
+            "agave"
+          ],
+          [
+            129227,
+            5,
+            "3r5Z..etTk",
             "agave"
           ],
           [
@@ -4181,13 +4181,13 @@
         }
       },
       "error": null,
-      "fetched_at": "2026-12-09T22:06:18Z"
+      "fetched_at": "2026-12-10T10:21:04Z"
     },
     "supply": {
       "ok": true,
       "data": {
-        "total_supply_sol": 639013242,
-        "circulating_supply_sol": 593921052,
+        "total_supply_sol": 639013056,
+        "circulating_supply_sol": 593920866,
         "non_circulating_supply_sol": 45092190,
         "fees": {
           "error": "block sample unavailable: getBlock: Transaction version (1) is not supported by the requesting client. Please try the request again with the following configuration parameter: \"maxSupportedTransactionVersion\": 1 (code -32015)"
@@ -4199,31 +4199,27 @@
           {
             "label": "USDC mint",
             "address": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
-            "last_activity_unix": 1796853978,
+            "last_activity_unix": 1796898063,
             "seconds_since_activity": 0
           },
           {
             "label": "Jupiter v6",
             "address": "JUP6LkbZbjS1jKKwapdHNy74zcZ3tLUZoi5QNyVTaV4",
-            "last_activity_unix": 1796853979,
+            "last_activity_unix": 1796898063,
             "seconds_since_activity": 0
           }
         ]
       },
       "error": null,
-      "fetched_at": "2026-12-09T22:06:19Z"
+      "fetched_at": "2026-12-10T10:21:04Z"
     },
     "defillama": {
       "ok": true,
       "data": {
-        "tvl_usd": 4330148332,
-        "tvl_change_24h_pct": 5.38,
-        "tvl_change_7d_pct": -7.91,
+        "tvl_usd": 4204612198,
+        "tvl_change_24h_pct": 1.42,
+        "tvl_change_7d_pct": -9.88,
         "tvl_series": [
-          {
-            "date": 1794268800,
-            "tvl_usd": 5106197651
-          },
           {
             "date": 1794355200,
             "tvl_usd": 5082011303
@@ -4338,64 +4334,68 @@
           },
           {
             "date": 1796774400,
-            "tvl_usd": 4330148332
+            "tvl_usd": 4145946368
+          },
+          {
+            "date": 1796860800,
+            "tvl_usd": 4204612198
           }
         ],
-        "stablecoin_supply_usd": 13211499577,
-        "dex_volume_24h_usd": 1036986871.0400001,
-        "dex_volume_7d_usd": 11957850476.499998,
-        "dex_volume_change_24h_pct": -27.83,
-        "network_fees_24h_usd": 294447,
-        "jito_tips_24h_usd": 83754,
-        "rev_24h_usd": 378201,
+        "stablecoin_supply_usd": 13150253103,
+        "dex_volume_24h_usd": 1244939418.38,
+        "dex_volume_7d_usd": 11537738020.919998,
+        "dex_volume_change_24h_pct": 20.05,
+        "network_fees_24h_usd": 353494,
+        "jito_tips_24h_usd": 84736,
+        "rev_24h_usd": 438230,
         "rev_includes_tips": true,
-        "app_fees_24h_usd": 5862247.939999997,
-        "rwa_tvl_usd": 271762417,
+        "app_fees_24h_usd": 6177317.84,
+        "rwa_tvl_usd": 272487583,
         "rwa_protocol_count": 9,
         "rwa_top": [
           {
             "name": "Huma",
-            "tvl_usd": 264523288
+            "tvl_usd": 265261384
           },
           {
             "name": "Mansory",
-            "tvl_usd": 2235081
+            "tvl_usd": 2224900
           },
           {
             "name": "Exceed Finance exUSDC",
-            "tvl_usd": 1896762
+            "tvl_usd": 1896872
           },
           {
             "name": "International Stable Currency",
-            "tvl_usd": 1352819
+            "tvl_usd": 1350130
           },
           {
             "name": "Byzanlink RWA Markets",
-            "tvl_usd": 961885
+            "tvl_usd": 961803
           }
         ]
       },
       "error": null,
-      "fetched_at": "2026-12-09T22:06:09Z"
+      "fetched_at": "2026-12-10T10:20:54Z"
     },
     "price": {
       "ok": true,
       "data": {
-        "price_usd": 61.89,
-        "market_cap_usd": 36759845126,
+        "price_usd": 59.58,
+        "market_cap_usd": 35387088715,
         "market_cap_rank": 7,
-        "volume_24h_usd": 3391102473,
-        "change_24h_pct": 3.48745,
-        "change_7d_pct": -14.4063,
+        "volume_24h_usd": 3956959040,
+        "change_24h_pct": -1.34642,
+        "change_7d_pct": -10.8178,
         "ath_usd": 293.31,
-        "from_ath_pct": -78.89819,
+        "from_ath_pct": -79.6864,
         "price_source": "coingecko",
-        "jupiter_price_usd": 61.872500269455244,
-        "price_divergence_pct": 0.028,
+        "jupiter_price_usd": 59.607315317286655,
+        "price_divergence_pct": 0.046,
         "price_sources_agree": true
       },
       "error": null,
-      "fetched_at": "2026-12-09T22:06:07Z"
+      "fetched_at": "2026-12-10T10:20:52Z"
     },
     "news": {
       "ok": true,
@@ -4531,13 +4531,13 @@
         ]
       },
       "error": null,
-      "fetched_at": "2026-12-09T22:06:13Z"
+      "fetched_at": "2026-12-10T10:20:58Z"
     },
     "solana_com": {
       "ok": false,
       "data": null,
       "error": "HTTP 429 (https://solana.com/data)",
-      "fetched_at": "2026-12-09T22:06:11Z"
+      "fetched_at": "2026-12-10T10:20:56Z"
     },
     "dune": {
       "ok": true,
@@ -4546,7 +4546,7 @@
         "note": "set DUNE_API_KEY and add dune_query_ids to config.json to enrich the report with Dune dashboard data"
       },
       "error": null,
-      "fetched_at": "2026-12-09T22:06:07Z"
+      "fetched_at": "2026-12-10T10:20:52Z"
     }
   },
   "anomalies": {
@@ -4559,16 +4559,6 @@
       }
     ],
     "log": [
-      {
-        "seen_at": "2026-12-05T00:10:18Z",
-        "kind": "statistical",
-        "severity": "alert",
-        "metric": "price.price_usd",
-        "message": "SOL price is 5.8 standard deviations below its recent mean (56.75 vs 70.438)",
-        "value": 56.75,
-        "baseline_mean": 70.438,
-        "z_score": -5.8
-      },
       {
         "seen_at": "2026-12-05T00:10:18Z",
         "kind": "rule",
@@ -4716,16 +4706,19 @@
         "severity": "warning",
         "metric": "sources.solana_com",
         "message": "data source 'solana_com' failed this run"
+      },
+      {
+        "seen_at": "2026-12-10T10:21:04Z",
+        "kind": "rule",
+        "severity": "warning",
+        "metric": "sources.solana_com",
+        "message": "data source 'solana_com' failed this run"
       }
     ],
     "armed": true
   },
   "series": {
     "network.tps_true": [
-      [
-        "2026-12-02T13:59:04Z",
-        1685.8
-      ],
       [
         "2026-12-03T16:18:47Z",
         2339.2
@@ -4793,13 +4786,13 @@
       [
         "2026-12-09T22:06:19Z",
         2385.9
+      ],
+      [
+        "2026-12-10T10:21:04Z",
+        1233.2
       ]
     ],
     "price.price_usd": [
-      [
-        "2026-12-02T13:59:04Z",
-        72.4
-      ],
       [
         "2026-12-03T16:18:47Z",
         68.79
@@ -4867,13 +4860,13 @@
       [
         "2026-12-09T22:06:19Z",
         61.89
+      ],
+      [
+        "2026-12-10T10:21:04Z",
+        59.58
       ]
     ],
     "validators.delinquent_stake_pct": [
-      [
-        "2026-12-02T13:59:04Z",
-        0.06
-      ],
       [
         "2026-12-03T16:18:47Z",
         0.12
@@ -4940,6 +4933,10 @@
       ],
       [
         "2026-12-09T22:06:19Z",
+        0.05
+      ],
+      [
+        "2026-12-10T10:21:04Z",
         0.05
       ]
     ]

@@ -1,6 +1,6 @@
 # Solana Ecosystem Report
 
-> Generated 2026-12-11T03:40:06Z - heliostat 0.1.0 - 6/8 sources ok - refreshes every 15 min
+> Generated 2026-12-11T20:05:39Z - heliostat 0.1.0 - 6/8 sources ok - refreshes every 15 min
 
 ## Anomalies
 
@@ -8,37 +8,37 @@
 
 **Recently seen**
 
-- 2026-12-09T06:59Z delinquent stake is 5.2 standard deviations above its recent mean (0.26 vs 0.07375)
 - 2026-12-09T06:59Z data source 'solana_com' failed this run
 - 2026-12-09T22:06Z data source 'solana_com' failed this run
 - 2026-12-10T10:21Z data source 'solana_com' failed this run
 - 2026-12-11T03:40Z data source 'solana_com' failed this run
+- 2026-12-11T20:05Z data source 'solana_com' failed this run
 
 ## Network
 
 | Metric | Value |
 |---|---|
 | Health | healthy |
-| True TPS (non-vote) | 1,726 |
-| Total TPS (incl. votes) | 1,726 |
-| Peak true TPS (30 min) | 2,316 |
+| True TPS (non-vote) | 1,908 |
+| Total TPS (incl. votes) | 1,908 |
+| Peak true TPS (30 min) | 2,628 |
 | Mean slot time | 0.214 s |
-| Slot | 480,054,534 |
-| Block height | 458,062,294 |
-| Epoch | 1111 - 23.74% complete, ~19.6 h remaining |
+| Slot | 480,330,021 |
+| Block height | 458,337,543 |
+| Epoch | 1111 - 87.51% complete, ~3.2 h remaining |
 
 ## Validators
 
 | Metric | Value |
 |---|---|
-| Active validators | 637 |
-| Delinquent | 41 (0.02% of stake) |
+| Active validators | 636 |
+| Delinquent | 42 (0.02% of stake) |
 | Consensus stall buffer | 0.1% of the 33.3% halt threshold consumed |
 | Total stake | 412,165,877 SOL |
 | Nakamoto coefficient | 18 |
 | Top-10 stake share | 25.1% |
 | Top-20 stake share | 35.8% |
-| Client stake split | agave 99.0% / firedancer 0.9% / unknown 0.1% |
+| Client stake split | agave 98.9% / firedancer 0.9% / unknown 0.1% |
 | Stake-weighted commission | 26.81% |
 
 **Top validators by stake**
@@ -60,31 +60,31 @@
 
 | Metric | Value |
 |---|---|
-| SOL price | $57.97 (-5.0% 24h, -15.6% 7d) |
-| Price sources | cross-checked, 0.214% apart |
-| Market cap | $34.45B |
-| TVL | $4.06B (-2.1% 24h) |
-| Stablecoin supply | $12.89B |
-| DEX volume (24h) | $1.32B |
-| REV (24h) | $442.6K (network fees $353.5K + Jito tips $89.1K) |
-| App fees (24h) | $6.25M |
+| SOL price | $56.06 (-5.6% 24h, -10.1% 7d) |
+| Price sources | cross-checked, 0.072% apart |
+| Market cap | $33.31B |
+| TVL | $3.98B (-6.5% 24h) |
+| Stablecoin supply | $12.96B |
+| DEX volume (24h) | $1.11B |
+| REV (24h) | $415.6K (network fees $311.6K + Jito tips $104.0K) |
+| App fees (24h) | $5.95M |
 | Median fee (user txs) | – lamports |
-| Circulating supply | 594,180,845 SOL |
+| Circulating supply | 594,180,575 SOL |
 
 ## Ecosystem Growth
 
 | Metric | Value |
 |---|---|
-| Tokenized assets (RWA) on Solana | $248.63M across 9 protocols |
+| Tokenized assets (RWA) on Solana | $249.97M across 9 protocols |
 | Daily active addresses | available via optional DUNE_API_KEY |
 
 **Largest tokenized-asset protocols**
 
-- Huma: $241.43M
-- Mansory: $2.21M
+- Huma: $242.72M
+- Mansory: $2.19M
 - Exceed Finance exUSDC: $1.90M
-- International Stable Currency: $1.34M
-- Byzanlink RWA Markets: $961.8K
+- International Stable Currency: $1.41M
+- Byzanlink RWA Markets: $961.9K
 
 ## News & Upgrades
 
@@ -109,21 +109,21 @@
 
 **SIMD Activity**
 
+- [Amend SIMD-0701: remove epoch-keyed fields (#766)](https://github.com/solana-foundation/solana-improvement-documents/commit/57104715aeb8cccb499fe70890acb5722bf25614) - 2026-12-11
+- [VoteStateV5: clarifications on when deserialization must fail (#746)](https://github.com/solana-foundation/solana-improvement-documents/commit/eff6ac985142f973b12d1e378d9e04ac52553abb) - 2026-12-11
 - [SIMD-0676: On-Chain Epoch Stakes (#676)](https://github.com/solana-foundation/solana-improvement-documents/commit/1974773ff2279699b534e41934248c40a1413bfa) - 2026-12-04
-- [rewards: Use live block commission collector (#700)](https://github.com/solana-foundation/solana-improvement-documents/commit/84d9b495da43121f6b140e7663e90006f0f15abb) - 2026-12-01
-- [VoteStateV5: updates to break dependency on SIMD-0674 (#740)](https://github.com/solana-foundation/solana-improvement-documents/commit/9aff56d713f8599714ac091b660cd7c818872105) - 2026-12-01
 
 ## Data Sources
 
 | Source | Status | Fetched |
 |---|---|---|
-| network | ok | 2026-12-11T03:39:56Z |
-| validators | ok | 2026-12-11T03:40:06Z |
-| supply | ok | 2026-12-11T03:40:06Z |
-| defillama | ok | 2026-12-11T03:39:56Z |
-| price | ok | 2026-12-11T03:39:54Z |
-| news | ok | 2026-12-11T03:40:00Z |
-| solana_com | failed: HTTP 429 (https://solana.com/data) | 2026-12-11T03:39:59Z |
-| dune | off (optional) | 2026-12-11T03:39:54Z |
+| network | ok | 2026-12-11T20:05:29Z |
+| validators | ok | 2026-12-11T20:05:39Z |
+| supply | ok | 2026-12-11T20:05:38Z |
+| defillama | ok | 2026-12-11T20:05:29Z |
+| price | ok | 2026-12-11T20:05:27Z |
+| news | ok | 2026-12-11T20:05:33Z |
+| solana_com | failed: HTTP 429 (https://solana.com/data) | 2026-12-11T20:05:31Z |
+| dune | off (optional) | 2026-12-11T20:05:27Z |
 
 _On-chain data served by `https://api.mainnet-beta.solana.com`._

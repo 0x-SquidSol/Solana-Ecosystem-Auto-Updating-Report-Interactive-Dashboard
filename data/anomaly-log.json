@@ -1,19 +1,5 @@
 [
  {
-  "seen_at": "2026-11-28T17:41:05Z",
-  "kind": "rule",
-  "severity": "warning",
-  "metric": "sources.solana_com",
-  "message": "data source 'solana_com' failed this run"
- },
- {
-  "seen_at": "2026-11-28T22:56:18Z",
-  "kind": "rule",
-  "severity": "warning",
-  "metric": "sources.solana_com",
-  "message": "data source 'solana_com' failed this run"
- },
- {
   "seen_at": "2026-11-29T03:24:31Z",
   "kind": "rule",
   "severity": "warning",
@@ -361,6 +347,23 @@
  },
  {
   "seen_at": "2026-12-12T10:30:24Z",
+  "kind": "rule",
+  "severity": "warning",
+  "metric": "sources.solana_com",
+  "message": "data source 'solana_com' failed this run"
+ },
+ {
+  "seen_at": "2026-12-13T02:18:21Z",
+  "kind": "statistical",
+  "severity": "warning",
+  "metric": "network.mean_slot_time_secs",
+  "message": "slot time is 2.7 standard deviations above its recent mean (0.215 vs 0.213714)",
+  "value": 0.215,
+  "baseline_mean": 0.2137,
+  "z_score": 2.74
+ },
+ {
+  "seen_at": "2026-12-13T02:18:21Z",
   "kind": "rule",
   "severity": "warning",
   "metric": "sources.solana_com",

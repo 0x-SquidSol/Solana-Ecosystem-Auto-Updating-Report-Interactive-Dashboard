@@ -1,32 +1,5 @@
 [
  {
-  "seen_at": "2026-12-03T16:18:47Z",
-  "kind": "statistical",
-  "severity": "alert",
-  "metric": "defillama.tvl_usd",
-  "message": "TVL is 4.7 standard deviations below its recent mean (4.37B vs 4.60B)",
-  "value": 4374253542.0,
-  "baseline_mean": 4597349553.6471,
-  "z_score": -4.72
- },
- {
-  "seen_at": "2026-12-03T16:18:47Z",
-  "kind": "statistical",
-  "severity": "warning",
-  "metric": "price.price_usd",
-  "message": "SOL price is 2.9 standard deviations below its recent mean (68.79 vs 71.4606)",
-  "value": 68.79,
-  "baseline_mean": 71.4606,
-  "z_score": -2.93
- },
- {
-  "seen_at": "2026-12-03T16:18:47Z",
-  "kind": "rule",
-  "severity": "warning",
-  "metric": "sources.solana_com",
-  "message": "data source 'solana_com' failed this run"
- },
- {
   "seen_at": "2026-12-04T08:57:38Z",
   "kind": "statistical",
   "severity": "warning",
@@ -381,6 +354,23 @@
  },
  {
   "seen_at": "2026-12-17T14:18:13Z",
+  "kind": "rule",
+  "severity": "warning",
+  "metric": "sources.solana_com",
+  "message": "data source 'solana_com' failed this run"
+ },
+ {
+  "seen_at": "2026-12-17T19:09:35Z",
+  "kind": "statistical",
+  "severity": "warning",
+  "metric": "network.tps_true",
+  "message": "true TPS is 3.2 standard deviations above its recent mean (2,767 vs 1,662)",
+  "value": 2767.2,
+  "baseline_mean": 1662.1143,
+  "z_score": 3.17
+ },
+ {
+  "seen_at": "2026-12-17T19:09:35Z",
   "kind": "rule",
   "severity": "warning",
   "metric": "sources.solana_com",

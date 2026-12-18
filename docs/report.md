@@ -1,6 +1,6 @@
 # Solana Ecosystem Report
 
-> Generated 2026-12-18T14:13:27Z - heliostat 0.1.0 - 6/8 sources ok - refreshes every 15 min
+> Generated 2026-12-18T18:53:11Z - heliostat 0.1.0 - 6/8 sources ok - refreshes every 15 min
 
 ## Anomalies
 
@@ -8,24 +8,24 @@
 
 **Recently seen**
 
-- 2026-12-17T19:09Z data source 'solana_com' failed this run
 - 2026-12-17T22:46Z data source 'solana_com' failed this run
 - 2026-12-18T01:51Z data source 'solana_com' failed this run
 - 2026-12-18T07:28Z data source 'solana_com' failed this run
 - 2026-12-18T14:13Z data source 'solana_com' failed this run
+- 2026-12-18T18:53Z data source 'solana_com' failed this run
 
 ## Network
 
 | Metric | Value |
 |---|---|
 | Health | healthy |
-| True TPS (non-vote) | 1,719 |
-| Total TPS (incl. votes) | 1,719 |
-| Peak true TPS (30 min) | 2,167 |
+| True TPS (non-vote) | 1,966 |
+| Total TPS (incl. votes) | 1,966 |
+| Peak true TPS (30 min) | 2,486 |
 | Mean slot time | 0.217 s |
-| Slot | 483,033,006 |
-| Block height | 461,034,774 |
-| Epoch | 1118 - 13.20% complete, ~22.6 h remaining |
+| Slot | 483,110,294 |
+| Block height | 461,112,033 |
+| Epoch | 1118 - 31.09% complete, ~17.9 h remaining |
 
 ## Validators
 
@@ -38,7 +38,7 @@
 | Nakamoto coefficient | 18 |
 | Top-10 stake share | 25.2% |
 | Top-20 stake share | 35.8% |
-| Client stake split | agave 99.6% / firedancer 0.4% |
+| Client stake split | agave 99.1% / firedancer 0.9% |
 | Stake-weighted commission | 26.77% |
 
 **Top validators by stake**
@@ -60,30 +60,30 @@
 
 | Metric | Value |
 |---|---|
-| SOL price | $54.76 (-3.7% 24h, -4.4% 7d) |
-| Price sources | cross-checked, 0.015% apart |
-| Market cap | $32.62B |
-| TVL | $3.85B (+0.1% 24h) |
-| Stablecoin supply | $12.85B |
+| SOL price | $57.74 (-0.3% 24h, +1.0% 7d) |
+| Price sources | cross-checked, 0.087% apart |
+| Market cap | $34.41B |
+| TVL | $3.91B (+1.6% 24h) |
+| Stablecoin supply | $12.58B |
 | DEX volume (24h) | $1.07B |
-| REV (24h) | $407.8K (network fees $321.1K + Jito tips $86.7K) |
+| REV (24h) | $405.2K (network fees $321.1K + Jito tips $84.1K) |
 | App fees (24h) | $6.13M |
 | Median fee (user txs) | – lamports |
-| Circulating supply | 595,707,378 SOL |
+| Circulating supply | 595,703,454 SOL |
 
 ## Ecosystem Growth
 
 | Metric | Value |
 |---|---|
-| Tokenized assets (RWA) on Solana | $285.08M across 10 protocols |
+| Tokenized assets (RWA) on Solana | $285.37M across 10 protocols |
 | Daily active addresses | available via optional DUNE_API_KEY |
 
 **Largest tokenized-asset protocols**
 
-- Huma: $248.67M
+- Huma: $248.68M
 - Ethena USDtb: $30.26M
-- Exceed Finance exUSDC: $2.20M
-- Mansory: $2.17M
+- Exceed Finance exUSDC: $2.45M
+- Mansory: $2.20M
 - Byzanlink RWA Markets: $964.7K
 
 ## News & Upgrades
@@ -109,21 +109,21 @@
 
 **SIMD Activity**
 
+- [amend 558: support multiple leaders (#767)](https://github.com/solana-foundation/solana-improvement-documents/commit/a00e2e24029c81a2383fc142fb374971e25886be) - 2026-12-18
 - [SIMD-0759: Typed Transaction Signers (#759)](https://github.com/solana-foundation/solana-improvement-documents/commit/74c50984158b8fd7271cd4af95e274aa9b0e96e7) - 2026-12-17
 - [Amend SIMD-0701: remove epoch-keyed fields (#766)](https://github.com/solana-foundation/solana-improvement-documents/commit/57104715aeb8cccb499fe70890acb5722bf25614) - 2026-12-11
-- [VoteStateV5: clarifications on when deserialization must fail (#746)](https://github.com/solana-foundation/solana-improvement-documents/commit/eff6ac985142f973b12d1e378d9e04ac52553abb) - 2026-12-11
 
 ## Data Sources
 
 | Source | Status | Fetched |
 |---|---|---|
-| network | ok | 2026-12-18T14:13:16Z |
-| validators | ok | 2026-12-18T14:13:25Z |
-| supply | ok | 2026-12-18T14:13:27Z |
-| defillama | ok | 2026-12-18T14:13:16Z |
-| price | ok | 2026-12-18T14:13:14Z |
-| news | ok | 2026-12-18T14:13:20Z |
-| solana_com | failed: HTTP 429 (https://solana.com/data) | 2026-12-18T14:13:18Z |
-| dune | off (optional) | 2026-12-18T14:13:14Z |
+| network | ok | 2026-12-18T18:52:58Z |
+| validators | ok | 2026-12-18T18:53:10Z |
+| supply | ok | 2026-12-18T18:53:11Z |
+| defillama | ok | 2026-12-18T18:53:00Z |
+| price | ok | 2026-12-18T18:52:56Z |
+| news | ok | 2026-12-18T18:53:03Z |
+| solana_com | failed: HTTP 429 (https://solana.com/data) | 2026-12-18T18:53:00Z |
+| dune | off (optional) | 2026-12-18T18:52:56Z |
 
 _On-chain data served by `https://api.mainnet-beta.solana.com`._

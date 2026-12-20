@@ -1,6 +1,6 @@
 # Solana Ecosystem Report
 
-> Generated 2026-12-20T17:55:54Z - heliostat 0.1.0 - 6/8 sources ok - refreshes every 15 min
+> Generated 2026-12-20T20:55:13Z - heliostat 0.1.0 - 6/8 sources ok - refreshes every 15 min
 
 ## Anomalies
 
@@ -8,24 +8,24 @@
 
 **Recently seen**
 
-- 2026-12-19T23:14Z data source 'solana_com' failed this run
 - 2026-12-20T01:55Z data source 'solana_com' failed this run
 - 2026-12-20T07:22Z data source 'solana_com' failed this run
 - 2026-12-20T13:36Z data source 'solana_com' failed this run
 - 2026-12-20T17:55Z data source 'solana_com' failed this run
+- 2026-12-20T20:55Z data source 'solana_com' failed this run
 
 ## Network
 
 | Metric | Value |
 |---|---|
 | Health | healthy |
-| True TPS (non-vote) | 1,573 |
-| Total TPS (incl. votes) | 1,573 |
-| Peak true TPS (30 min) | 2,183 |
-| Mean slot time | 0.216 s |
-| Slot | 483,892,257 |
-| Block height | 461,893,853 |
-| Epoch | 1120 - 12.10% complete, ~22.8 h remaining |
+| True TPS (non-vote) | 2,010 |
+| Total TPS (incl. votes) | 2,010 |
+| Peak true TPS (30 min) | 3,091 |
+| Mean slot time | 0.217 s |
+| Slot | 483,941,937 |
+| Block height | 461,943,516 |
+| Epoch | 1120 - 23.60% complete, ~19.9 h remaining |
 
 ## Validators
 
@@ -60,30 +60,30 @@
 
 | Metric | Value |
 |---|---|
-| SOL price | $60.26 (+1.2% 24h, +4.1% 7d) |
-| Price sources | cross-checked, 0.112% apart |
-| Market cap | $35.91B |
+| SOL price | $60.17 (+0.4% 24h, +4.5% 7d) |
+| Price sources | cross-checked, 0.070% apart |
+| Market cap | $35.85B |
 | TVL | $4.06B (+0.8% 24h) |
-| Stablecoin supply | $12.45B |
+| Stablecoin supply | $12.44B |
 | DEX volume (24h) | $855.19M |
-| REV (24h) | $333.0K (network fees $268.1K + Jito tips $64.8K) |
+| REV (24h) | $333.1K (network fees $268.1K + Jito tips $64.9K) |
 | App fees (24h) | $5.14M |
 | Median fee (user txs) | – lamports |
-| Circulating supply | 595,913,363 SOL |
+| Circulating supply | 595,913,313 SOL |
 
 ## Ecosystem Growth
 
 | Metric | Value |
 |---|---|
-| Tokenized assets (RWA) on Solana | $285.80M across 10 protocols |
+| Tokenized assets (RWA) on Solana | $285.82M across 10 protocols |
 | Daily active addresses | available via optional DUNE_API_KEY |
 
 **Largest tokenized-asset protocols**
 
 - Huma: $249.06M
-- Ethena USDtb: $30.26M
+- Ethena USDtb: $30.27M
 - Exceed Finance exUSDC: $2.45M
-- Mansory: $2.25M
+- Mansory: $2.26M
 - Byzanlink RWA Markets: $964.7K
 
 ## News & Upgrades
@@ -109,21 +109,21 @@
 
 **SIMD Activity**
 
+- [Amend SIMD-0676 to omit historical vote and root slots (#768)](https://github.com/solana-foundation/solana-improvement-documents/commit/4197d41dd8c1b208cdcedf227f5db884e097d567) - 2026-12-20
 - [amend 558: support multiple leaders (#767)](https://github.com/solana-foundation/solana-improvement-documents/commit/a00e2e24029c81a2383fc142fb374971e25886be) - 2026-12-18
 - [SIMD-0759: Typed Transaction Signers (#759)](https://github.com/solana-foundation/solana-improvement-documents/commit/74c50984158b8fd7271cd4af95e274aa9b0e96e7) - 2026-12-17
-- [Amend SIMD-0701: remove epoch-keyed fields (#766)](https://github.com/solana-foundation/solana-improvement-documents/commit/57104715aeb8cccb499fe70890acb5722bf25614) - 2026-12-11
 
 ## Data Sources
 
 | Source | Status | Fetched |
 |---|---|---|
-| network | ok | 2026-12-20T17:55:42Z |
-| validators | ok | 2026-12-20T17:55:51Z |
-| supply | ok | 2026-12-20T17:55:54Z |
-| defillama | ok | 2026-12-20T17:55:43Z |
-| price | ok | 2026-12-20T17:55:40Z |
-| news | ok | 2026-12-20T17:55:46Z |
-| solana_com | failed: HTTP 429 (https://solana.com/data) | 2026-12-20T17:55:45Z |
-| dune | off (optional) | 2026-12-20T17:55:40Z |
+| network | ok | 2026-12-20T20:55:02Z |
+| validators | ok | 2026-12-20T20:55:11Z |
+| supply | ok | 2026-12-20T20:55:13Z |
+| defillama | ok | 2026-12-20T20:55:02Z |
+| price | ok | 2026-12-20T20:55:01Z |
+| news | ok | 2026-12-20T20:55:06Z |
+| solana_com | failed: HTTP 429 (https://solana.com/data) | 2026-12-20T20:55:05Z |
+| dune | off (optional) | 2026-12-20T20:55:00Z |
 
 _On-chain data served by `https://api.mainnet-beta.solana.com`._

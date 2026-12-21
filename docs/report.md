@@ -1,6 +1,6 @@
 # Solana Ecosystem Report
 
-> Generated 2026-12-21T05:26:14Z - heliostat 0.1.0 - 6/8 sources ok - refreshes every 15 min
+> Generated 2026-12-21T13:22:35Z - heliostat 0.1.0 - 6/8 sources ok - refreshes every 15 min
 
 ## Anomalies
 
@@ -8,31 +8,31 @@
 
 **Recently seen**
 
-- 2026-12-20T13:36Z data source 'solana_com' failed this run
 - 2026-12-20T17:55Z data source 'solana_com' failed this run
 - 2026-12-20T20:55Z data source 'solana_com' failed this run
 - 2026-12-21T00:00Z data source 'solana_com' failed this run
 - 2026-12-21T05:26Z data source 'solana_com' failed this run
+- 2026-12-21T13:22Z data source 'solana_com' failed this run
 
 ## Network
 
 | Metric | Value |
 |---|---|
 | Health | healthy |
-| True TPS (non-vote) | 1,425 |
-| Total TPS (incl. votes) | 1,425 |
-| Peak true TPS (30 min) | 1,841 |
-| Mean slot time | 0.216 s |
-| Slot | 484,083,739 |
-| Block height | 462,085,299 |
-| Epoch | 1120 - 56.42% complete, ~11.3 h remaining |
+| True TPS (non-vote) | 1,465 |
+| Total TPS (incl. votes) | 1,465 |
+| Peak true TPS (30 min) | 1,944 |
+| Mean slot time | 0.217 s |
+| Slot | 484,215,731 |
+| Block height | 462,217,288 |
+| Epoch | 1120 - 86.98% complete, ~3.4 h remaining |
 
 ## Validators
 
 | Metric | Value |
 |---|---|
-| Active validators | 641 |
-| Delinquent | 46 (0.06% of stake) |
+| Active validators | 642 |
+| Delinquent | 45 (0.06% of stake) |
 | Consensus stall buffer | 0.2% of the 33.3% halt threshold consumed |
 | Total stake | 413,469,221 SOL |
 | Nakamoto coefficient | 18 |
@@ -60,31 +60,31 @@
 
 | Metric | Value |
 |---|---|
-| SOL price | $58.98 (-0.1% 24h, +2.7% 7d) |
-| Price sources | cross-checked, 0.029% apart |
-| Market cap | $35.16B |
-| TVL | $4.02B (-1.2% 24h) |
+| SOL price | $57.65 (-5.4% 24h, +0.8% 7d) |
+| Price sources | cross-checked, 0.035% apart |
+| Market cap | $34.35B |
+| TVL | $3.97B (-2.3% 24h) |
 | Stablecoin supply | $12.51B |
-| DEX volume (24h) | $884.52M |
-| REV (24h) | $326.1K (network fees $243.6K + Jito tips $82.5K) |
-| App fees (24h) | $5.14M |
+| DEX volume (24h) | $860.48M |
+| REV (24h) | $331.2K (network fees $243.6K + Jito tips $87.6K) |
+| App fees (24h) | $5.22M |
 | Median fee (user txs) | – lamports |
-| Circulating supply | 595,913,181 SOL |
+| Circulating supply | 595,913,085 SOL |
 
 ## Ecosystem Growth
 
 | Metric | Value |
 |---|---|
-| Tokenized assets (RWA) on Solana | $285.91M across 10 protocols |
+| Tokenized assets (RWA) on Solana | $283.95M across 10 protocols |
 | Daily active addresses | available via optional DUNE_API_KEY |
 
 **Largest tokenized-asset protocols**
 
-- Huma: $249.18M
+- Huma: $247.25M
 - Ethena USDtb: $30.27M
 - Exceed Finance exUSDC: $2.45M
-- Mansory: $2.23M
-- Byzanlink RWA Markets: $964.8K
+- Mansory: $2.21M
+- Byzanlink RWA Markets: $964.7K
 
 ## News & Upgrades
 
@@ -117,13 +117,13 @@
 
 | Source | Status | Fetched |
 |---|---|---|
-| network | ok | 2026-12-21T05:26:04Z |
-| validators | ok | 2026-12-21T05:26:13Z |
-| supply | ok | 2026-12-21T05:26:14Z |
-| defillama | ok | 2026-12-21T05:26:05Z |
-| price | ok | 2026-12-21T05:26:02Z |
-| news | ok | 2026-12-21T05:26:08Z |
-| solana_com | failed: HTTP 429 (https://solana.com/data) | 2026-12-21T05:26:06Z |
-| dune | off (optional) | 2026-12-21T05:26:02Z |
+| network | ok | 2026-12-21T13:22:24Z |
+| validators | ok | 2026-12-21T13:22:34Z |
+| supply | ok | 2026-12-21T13:22:35Z |
+| defillama | ok | 2026-12-21T13:22:25Z |
+| price | ok | 2026-12-21T13:22:22Z |
+| news | ok | 2026-12-21T13:22:27Z |
+| solana_com | failed: HTTP 429 (https://solana.com/data) | 2026-12-21T13:22:26Z |
+| dune | off (optional) | 2026-12-21T13:22:22Z |
 
 _On-chain data served by `https://api.mainnet-beta.solana.com`._

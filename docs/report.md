@@ -1,6 +1,6 @@
 # Solana Ecosystem Report
 
-> Generated 2026-12-23T15:34:17Z - heliostat 0.1.0 - 6/8 sources ok - refreshes every 15 min
+> Generated 2026-12-23T20:53:20Z - heliostat 0.1.0 - 6/8 sources ok - refreshes every 15 min
 
 ## Anomalies
 
@@ -8,83 +8,83 @@
 
 **Recently seen**
 
-- 2026-12-22T17:13Z data source 'solana_com' failed this run
 - 2026-12-22T21:56Z data source 'solana_com' failed this run
 - 2026-12-23T01:54Z data source 'solana_com' failed this run
 - 2026-12-23T08:00Z data source 'solana_com' failed this run
 - 2026-12-23T15:34Z data source 'solana_com' failed this run
+- 2026-12-23T20:53Z data source 'solana_com' failed this run
 
 ## Network
 
 | Metric | Value |
 |---|---|
 | Health | healthy |
-| True TPS (non-vote) | 2,068 |
-| Total TPS (incl. votes) | 2,068 |
-| Peak true TPS (30 min) | 2,713 |
-| Mean slot time | 0.217 s |
-| Slot | 485,050,209 |
-| Block height | 463,051,488 |
-| Epoch | 1122 - 80.14% complete, ~5.2 h remaining |
+| True TPS (non-vote) | 2,013 |
+| Total TPS (incl. votes) | 2,013 |
+| Peak true TPS (30 min) | 2,642 |
+| Mean slot time | 0.215 s |
+| Slot | 485,138,795 |
+| Block height | 463,140,022 |
+| Epoch | 1123 - 0.65% complete, ~25.6 h remaining |
 
 ## Validators
 
 | Metric | Value |
 |---|---|
 | Active validators | 640 |
-| Delinquent | 50 (0.08% of stake) |
-| Consensus stall buffer | 0.2% of the 33.3% halt threshold consumed |
-| Total stake | 416,281,809 SOL |
+| Delinquent | 50 (0.04% of stake) |
+| Consensus stall buffer | 0.1% of the 33.3% halt threshold consumed |
+| Total stake | 416,202,155 SOL |
 | Nakamoto coefficient | 18 |
-| Top-10 stake share | 25.0% |
+| Top-10 stake share | 25.1% |
 | Top-20 stake share | 36.0% |
 | Client stake split | agave 99.1% / firedancer 0.9% |
-| Stake-weighted commission | 26.67% |
+| Stake-weighted commission | 26.65% |
 
 **Top validators by stake**
 
 | # | Vote account | Stake | Share | Commission |
 |---|---|---|---|---|
-| 1 | `CcaH..oTN1` | 16,724,183 SOL | 4.02% | 7% |
-| 2 | `he1i..uBtk` | 16,297,727 SOL | 3.92% | 0% |
-| 3 | `3N7s..iD5g` | 11,071,957 SOL | 2.66% | 0% |
-| 4 | `51JB..UNAm` | 10,439,983 SOL | 2.51% | 10% |
-| 5 | `8Gbw..F8iD` | 9,876,489 SOL | 2.37% | 0% |
-| 6 | `26pV..3dJx` | 9,256,642 SOL | 2.23% | 7% |
-| 7 | `Catz..Diqb` | 8,918,133 SOL | 2.14% | 5% |
-| 8 | `9QU2..29mF` | 8,112,296 SOL | 1.95% | 7% |
-| 9 | `Dumi..Zk4a` | 6,942,384 SOL | 1.67% | 0% |
-| 10 | `DdCN..v28m` | 6,544,999 SOL | 1.57% | 5% |
+| 1 | `CcaH..oTN1` | 16,735,594 SOL | 4.02% | 7% |
+| 2 | `he1i..uBtk` | 16,308,047 SOL | 3.92% | 0% |
+| 3 | `3N7s..iD5g` | 11,091,278 SOL | 2.67% | 0% |
+| 4 | `51JB..UNAm` | 10,473,619 SOL | 2.52% | 10% |
+| 5 | `8Gbw..F8iD` | 9,878,026 SOL | 2.37% | 0% |
+| 6 | `26pV..3dJx` | 9,256,039 SOL | 2.22% | 7% |
+| 7 | `Catz..Diqb` | 8,923,483 SOL | 2.14% | 5% |
+| 8 | `9QU2..29mF` | 8,127,460 SOL | 1.95% | 7% |
+| 9 | `Dumi..Zk4a` | 6,950,412 SOL | 1.67% | 0% |
+| 10 | `DdCN..v28m` | 6,576,669 SOL | 1.58% | 5% |
 
 ## Economy
 
 | Metric | Value |
 |---|---|
-| SOL price | $58.17 (+1.5% 24h, +6.1% 7d) |
-| Price sources | cross-checked, 0.001% apart |
-| Market cap | $34.71B |
-| TVL | $4.00B (+1.2% 24h) |
-| Stablecoin supply | $12.42B |
+| SOL price | $59.25 (-0.5% 24h, +10.0% 7d) |
+| Price sources | cross-checked, 0.145% apart |
+| Market cap | $35.34B |
+| TVL | $4.02B (+1.6% 24h) |
+| Stablecoin supply | $12.44B |
 | DEX volume (24h) | $1.45B |
-| REV (24h) | $443.1K (network fees $345.1K + Jito tips $98.0K) |
+| REV (24h) | $440.0K (network fees $345.1K + Jito tips $95.0K) |
 | App fees (24h) | $6.39M |
 | Median fee (user txs) | – lamports |
-| Circulating supply | 596,472,607 SOL |
+| Circulating supply | 596,528,004 SOL |
 
 ## Ecosystem Growth
 
 | Metric | Value |
 |---|---|
-| Tokenized assets (RWA) on Solana | $314.21M across 10 protocols |
+| Tokenized assets (RWA) on Solana | $314.36M across 10 protocols |
 | Daily active addresses | available via optional DUNE_API_KEY |
 
 **Largest tokenized-asset protocols**
 
-- Huma: $277.52M
+- Huma: $277.66M
 - Ethena USDtb: $30.25M
 - Exceed Finance exUSDC: $2.46M
-- Mansory: $2.23M
-- Byzanlink RWA Markets: $964.8K
+- Mansory: $2.25M
+- Byzanlink RWA Markets: $964.7K
 
 ## News & Upgrades
 
@@ -109,21 +109,21 @@
 
 **SIMD Activity**
 
+- [Clarify v5 commission selection in SIMD-0676 (#790)](https://github.com/solana-foundation/solana-improvement-documents/commit/eeeeb966deb9169b19a81cb03368b981b8d1cb31) - 2026-12-23
+- [SIMD 0772: Post Quantum Consensus Safety (#772)](https://github.com/solana-foundation/solana-improvement-documents/commit/22a89cbdb526db9f08ec05e5cc3f813ade5e5568) - 2026-12-23
 - [SIMD-0674: Validator Location Registration (#674)](https://github.com/solana-foundation/solana-improvement-documents/commit/2a456ae23ad34c6e5855b9548a8646a3af6ea822) - 2026-12-23
-- [SIMD-0723: Remove Durable Nonces (#723)](https://github.com/solana-foundation/solana-improvement-documents/commit/5000a473311a39a67fca8f40427b2b9c5d3ef328) - 2026-12-22
-- [Amend SIMD-0326: define BLS signer indices (#727)](https://github.com/solana-foundation/solana-improvement-documents/commit/a435124815635364ed9ee91cafc79663afa9c9d1) - 2026-12-21
 
 ## Data Sources
 
 | Source | Status | Fetched |
 |---|---|---|
-| network | ok | 2026-12-23T15:34:07Z |
-| validators | ok | 2026-12-23T15:34:17Z |
-| supply | ok | 2026-12-23T15:34:17Z |
-| defillama | ok | 2026-12-23T15:34:07Z |
-| price | ok | 2026-12-23T15:34:05Z |
-| news | ok | 2026-12-23T15:34:10Z |
-| solana_com | failed: HTTP 429 (https://solana.com/data) | 2026-12-23T15:34:09Z |
-| dune | off (optional) | 2026-12-23T15:34:05Z |
+| network | ok | 2026-12-23T20:53:09Z |
+| validators | ok | 2026-12-23T20:53:19Z |
+| supply | ok | 2026-12-23T20:53:20Z |
+| defillama | ok | 2026-12-23T20:53:08Z |
+| price | ok | 2026-12-23T20:53:07Z |
+| news | ok | 2026-12-23T20:53:12Z |
+| solana_com | failed: HTTP 429 (https://solana.com/data) | 2026-12-23T20:53:11Z |
+| dune | off (optional) | 2026-12-23T20:53:06Z |
 
 _On-chain data served by `https://api.mainnet-beta.solana.com`._

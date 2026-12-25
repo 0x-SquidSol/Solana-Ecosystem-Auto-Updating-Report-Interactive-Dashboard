@@ -1,6 +1,6 @@
 # Solana Ecosystem Report
 
-> Generated 2026-12-25T14:16:54Z - heliostat 0.1.0 - 6/8 sources ok - refreshes every 15 min
+> Generated 2026-12-25T19:58:11Z - heliostat 0.1.0 - 6/8 sources ok - refreshes every 15 min
 
 ## Anomalies
 
@@ -8,38 +8,38 @@
 
 **Recently seen**
 
-- 2026-12-24T20:21Z data source 'solana_com' failed this run
 - 2026-12-25T00:26Z data source 'solana_com' failed this run
 - 2026-12-25T06:39Z delinquent stake is 4.0 standard deviations above its recent mean (0.27 vs 0.0575758)
 - 2026-12-25T06:39Z data source 'solana_com' failed this run
 - 2026-12-25T14:16Z data source 'solana_com' failed this run
+- 2026-12-25T19:58Z data source 'solana_com' failed this run
 
 ## Network
 
 | Metric | Value |
 |---|---|
 | Health | healthy |
-| True TPS (non-vote) | 1,486 |
-| Total TPS (incl. votes) | 1,486 |
-| Peak true TPS (30 min) | 1,902 |
-| Mean slot time | 0.216 s |
-| Slot | 485,827,269 |
-| Block height | 463,827,556 |
-| Epoch | 1124 - 60.02% complete, ~10.4 h remaining |
+| True TPS (non-vote) | 1,835 |
+| Total TPS (incl. votes) | 1,835 |
+| Peak true TPS (30 min) | 2,290 |
+| Mean slot time | 0.217 s |
+| Slot | 485,921,972 |
+| Block height | 463,922,168 |
+| Epoch | 1124 - 81.94% complete, ~4.7 h remaining |
 
 ## Validators
 
 | Metric | Value |
 |---|---|
-| Active validators | 640 |
-| Delinquent | 50 (0.11% of stake) |
-| Consensus stall buffer | 0.3% of the 33.3% halt threshold consumed |
+| Active validators | 637 |
+| Delinquent | 53 (0.08% of stake) |
+| Consensus stall buffer | 0.2% of the 33.3% halt threshold consumed |
 | Total stake | 416,606,916 SOL |
 | Nakamoto coefficient | 18 |
 | Top-10 stake share | 25.2% |
-| Top-20 stake share | 36.2% |
+| Top-20 stake share | 36.1% |
 | Client stake split | agave 99.1% / firedancer 0.9% |
-| Stake-weighted commission | 26.61% |
+| Stake-weighted commission | 26.60% |
 
 **Top validators by stake**
 
@@ -60,31 +60,31 @@
 
 | Metric | Value |
 |---|---|
-| SOL price | $61.74 (+1.7% 24h, +11.7% 7d) |
-| Price sources | cross-checked, 0.073% apart |
-| Market cap | $36.84B |
-| TVL | $4.14B (+2.9% 24h) |
-| Stablecoin supply | $12.45B |
+| SOL price | $60.96 (+1.9% 24h, +6.4% 7d) |
+| Price sources | cross-checked, 0.010% apart |
+| Market cap | $36.37B |
+| TVL | $4.09B (+1.7% 24h) |
+| Stablecoin supply | $12.38B |
 | DEX volume (24h) | $1.42B |
-| REV (24h) | $351.7K (network fees $294.3K + Jito tips $57.5K) |
+| REV (24h) | $349.1K (network fees $294.3K + Jito tips $54.9K) |
 | App fees (24h) | $5.68M |
 | Median fee (user txs) | – lamports |
-| Circulating supply | 596,582,264 SOL |
+| Circulating supply | 596,582,165 SOL |
 
 ## Ecosystem Growth
 
 | Metric | Value |
 |---|---|
-| Tokenized assets (RWA) on Solana | $313.94M across 10 protocols |
+| Tokenized assets (RWA) on Solana | $323.40M across 10 protocols |
 | Daily active addresses | available via optional DUNE_API_KEY |
 
 **Largest tokenized-asset protocols**
 
-- Huma: $277.15M
-- Ethena USDtb: $30.30M
+- Huma: $286.64M
+- Ethena USDtb: $30.29M
 - Exceed Finance exUSDC: $2.46M
-- Mansory: $2.29M
-- Byzanlink RWA Markets: $964.7K
+- Mansory: $2.27M
+- Byzanlink RWA Markets: $964.8K
 
 ## News & Upgrades
 
@@ -117,13 +117,13 @@
 
 | Source | Status | Fetched |
 |---|---|---|
-| network | ok | 2026-12-25T14:16:44Z |
-| validators | ok | 2026-12-25T14:16:53Z |
-| supply | ok | 2026-12-25T14:16:54Z |
-| defillama | ok | 2026-12-25T14:16:44Z |
-| price | ok | 2026-12-25T14:16:42Z |
-| news | ok | 2026-12-25T14:16:47Z |
-| solana_com | failed: HTTP 429 (https://solana.com/data) | 2026-12-25T14:16:46Z |
-| dune | off (optional) | 2026-12-25T14:16:42Z |
+| network | ok | 2026-12-25T19:58:01Z |
+| validators | ok | 2026-12-25T19:58:10Z |
+| supply | ok | 2026-12-25T19:58:11Z |
+| defillama | ok | 2026-12-25T19:58:00Z |
+| price | ok | 2026-12-25T19:57:59Z |
+| news | ok | 2026-12-25T19:58:04Z |
+| solana_com | failed: HTTP 429 (https://solana.com/data) | 2026-12-25T19:58:03Z |
+| dune | off (optional) | 2026-12-25T19:57:58Z |
 
 _On-chain data served by `https://api.mainnet-beta.solana.com`._

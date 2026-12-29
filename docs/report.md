@@ -1,32 +1,31 @@
 # Solana Ecosystem Report
 
-> Generated 2026-12-29T17:44:42Z - heliostat 0.1.0 - 6/8 sources ok - refreshes every 15 min
+> Generated 2026-12-29T22:51:19Z - heliostat 0.1.0 - 6/8 sources ok - refreshes every 15 min
 
 ## Anomalies
 
-- 🔴 **ALERT**: true TPS is 4.5 standard deviations above its recent mean (3,201 vs 1,803)
 - 🟡 **WARNING**: data source 'solana_com' failed this run
 
 **Recently seen**
 
-- 2026-12-28T19:17Z data source 'solana_com' failed this run
 - 2026-12-29T02:32Z data source 'solana_com' failed this run
 - 2026-12-29T09:59Z data source 'solana_com' failed this run
 - 2026-12-29T17:44Z true TPS is 4.5 standard deviations above its recent mean (3,201 vs 1,803)
 - 2026-12-29T17:44Z data source 'solana_com' failed this run
+- 2026-12-29T22:51Z data source 'solana_com' failed this run
 
 ## Network
 
 | Metric | Value |
 |---|---|
 | Health | healthy |
-| True TPS (non-vote) | 3,201 |
-| Total TPS (incl. votes) | 3,201 |
-| Peak true TPS (30 min) | 3,955 |
-| Mean slot time | 0.216 s |
-| Slot | 487,482,559 |
-| Block height | 465,481,576 |
-| Epoch | 1128 - 43.19% complete, ~14.7 h remaining |
+| True TPS (non-vote) | 2,364 |
+| Total TPS (incl. votes) | 2,364 |
+| Peak true TPS (30 min) | 2,921 |
+| Mean slot time | 0.217 s |
+| Slot | 487,567,373 |
+| Block height | 465,566,363 |
+| Epoch | 1128 - 62.82% complete, ~9.7 h remaining |
 
 ## Validators
 
@@ -39,7 +38,7 @@
 | Nakamoto coefficient | 18 |
 | Top-10 stake share | 25.3% |
 | Top-20 stake share | 36.2% |
-| Client stake split | agave 99.1% / firedancer 0.9% |
+| Client stake split | agave 99.1% / firedancer 0.9% / unknown 0.0% |
 | Stake-weighted commission | 26.62% |
 
 **Top validators by stake**
@@ -61,28 +60,28 @@
 
 | Metric | Value |
 |---|---|
-| SOL price | $59.48 (+0.8% 24h, +3.3% 7d) |
-| Price sources | cross-checked, 0.397% apart |
-| Market cap | $35.50B |
-| TVL | $4.05B (+0.4% 24h) |
-| Stablecoin supply | $12.59B |
+| SOL price | $59.31 (-0.3% 24h, -0.7% 7d) |
+| Price sources | cross-checked, 0.010% apart |
+| Market cap | $35.40B |
+| TVL | $4.06B (+0.6% 24h) |
+| Stablecoin supply | $12.57B |
 | DEX volume (24h) | $1.21B |
-| REV (24h) | $364.2K (network fees $292.8K + Jito tips $71.4K) |
+| REV (24h) | $367.2K (network fees $292.8K + Jito tips $74.4K) |
 | App fees (24h) | $6.01M |
 | Median fee (user txs) | – lamports |
-| Circulating supply | 596,801,036 SOL |
+| Circulating supply | 596,800,892 SOL |
 
 ## Ecosystem Growth
 
 | Metric | Value |
 |---|---|
-| Tokenized assets (RWA) on Solana | $324.88M across 10 protocols |
+| Tokenized assets (RWA) on Solana | $324.96M across 10 protocols |
 | Daily active addresses | available via optional DUNE_API_KEY |
 
 **Largest tokenized-asset protocols**
 
-- Huma: $287.87M
-- Ethena USDtb: $30.28M
+- Huma: $287.95M
+- Ethena USDtb: $30.29M
 - Exceed Finance exUSDC: $2.94M
 - Mansory: $2.24M
 - Byzanlink RWA Markets: $964.7K
@@ -104,9 +103,9 @@
 
 **Firedancer Releases**
 
+- [Firedancer Mainnet Release v26.12.2](https://github.com/firedancer-io/firedancer/releases/tag/v26.12.2) - 2026-12-29
 - [Firedancer Testnet Release v26.12.1](https://github.com/firedancer-io/firedancer/releases/tag/v26.12.1) - 2026-12-22
 - [Firedancer Mainnet Release v26.11.5](https://github.com/firedancer-io/firedancer/releases/tag/v26.11.5) - 2026-12-22
-- [Firedancer Testnet Release v26.12.0](https://github.com/firedancer-io/firedancer/releases/tag/v26.12.0) - 2026-12-16
 
 **SIMD Activity**
 
@@ -118,13 +117,13 @@
 
 | Source | Status | Fetched |
 |---|---|---|
-| network | ok | 2026-12-29T17:44:31Z |
-| validators | ok | 2026-12-29T17:44:41Z |
-| supply | ok | 2026-12-29T17:44:42Z |
-| defillama | ok | 2026-12-29T17:44:31Z |
-| price | ok | 2026-12-29T17:44:29Z |
-| news | ok | 2026-12-29T17:44:34Z |
-| solana_com | failed: HTTP 429 (https://solana.com/data) | 2026-12-29T17:44:33Z |
-| dune | off (optional) | 2026-12-29T17:44:29Z |
+| network | ok | 2026-12-29T22:51:06Z |
+| validators | ok | 2026-12-29T22:51:16Z |
+| supply | ok | 2026-12-29T22:51:19Z |
+| defillama | ok | 2026-12-29T22:51:05Z |
+| price | ok | 2026-12-29T22:51:04Z |
+| news | ok | 2026-12-29T22:51:09Z |
+| solana_com | failed: HTTP 429 (https://solana.com/data) | 2026-12-29T22:51:08Z |
+| dune | off (optional) | 2026-12-29T22:51:03Z |
 
 _On-chain data served by `https://api.mainnet-beta.solana.com`._

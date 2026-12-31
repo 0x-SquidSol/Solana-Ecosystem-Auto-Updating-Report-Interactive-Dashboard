@@ -1,12 +1,5 @@
 [
  {
-  "seen_at": "2026-12-17T01:04:44Z",
-  "kind": "rule",
-  "severity": "warning",
-  "metric": "sources.solana_com",
-  "message": "data source 'solana_com' failed this run"
- },
- {
   "seen_at": "2026-12-17T07:11:38Z",
   "kind": "rule",
   "severity": "warning",
@@ -478,6 +471,23 @@
  },
  {
   "seen_at": "2026-12-30T23:23:15Z",
+  "kind": "rule",
+  "severity": "warning",
+  "metric": "sources.solana_com",
+  "message": "data source 'solana_com' failed this run"
+ },
+ {
+  "seen_at": "2026-12-31T03:46:10Z",
+  "kind": "statistical",
+  "severity": "alert",
+  "metric": "defillama.tvl_usd",
+  "message": "TVL is 6.2 standard deviations below its recent mean (3.89B vs 4.07B)",
+  "value": 3893211150.0,
+  "baseline_mean": 4070371518.1429,
+  "z_score": -6.21
+ },
+ {
+  "seen_at": "2026-12-31T03:46:10Z",
   "kind": "rule",
   "severity": "warning",
   "metric": "sources.solana_com",

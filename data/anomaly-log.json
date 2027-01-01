@@ -1,29 +1,5 @@
 [
  {
-  "seen_at": "2026-12-17T19:09:35Z",
-  "kind": "statistical",
-  "severity": "warning",
-  "metric": "network.tps_true",
-  "message": "true TPS is 3.2 standard deviations above its recent mean (2,767 vs 1,662)",
-  "value": 2767.2,
-  "baseline_mean": 1662.1143,
-  "z_score": 3.17
- },
- {
-  "seen_at": "2026-12-17T19:09:35Z",
-  "kind": "rule",
-  "severity": "warning",
-  "metric": "sources.solana_com",
-  "message": "data source 'solana_com' failed this run"
- },
- {
-  "seen_at": "2026-12-17T22:46:13Z",
-  "kind": "rule",
-  "severity": "warning",
-  "metric": "sources.solana_com",
-  "message": "data source 'solana_com' failed this run"
- },
- {
   "seen_at": "2026-12-18T01:51:11Z",
   "kind": "rule",
   "severity": "warning",
@@ -498,6 +474,13 @@
  },
  {
   "seen_at": "2026-12-31T19:01:27Z",
+  "kind": "rule",
+  "severity": "warning",
+  "metric": "sources.solana_com",
+  "message": "data source 'solana_com' failed this run"
+ },
+ {
+  "seen_at": "2027-01-01T00:25:02Z",
   "kind": "rule",
   "severity": "warning",
   "metric": "sources.solana_com",

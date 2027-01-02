@@ -1,19 +1,5 @@
 [
  {
-  "seen_at": "2026-12-18T22:31:42Z",
-  "kind": "rule",
-  "severity": "warning",
-  "metric": "sources.solana_com",
-  "message": "data source 'solana_com' failed this run"
- },
- {
-  "seen_at": "2026-12-19T01:40:09Z",
-  "kind": "rule",
-  "severity": "warning",
-  "metric": "sources.solana_com",
-  "message": "data source 'solana_com' failed this run"
- },
- {
   "seen_at": "2026-12-19T06:57:14Z",
   "kind": "rule",
   "severity": "warning",
@@ -484,6 +470,23 @@
  },
  {
   "seen_at": "2027-01-01T21:54:22Z",
+  "kind": "rule",
+  "severity": "warning",
+  "metric": "sources.solana_com",
+  "message": "data source 'solana_com' failed this run"
+ },
+ {
+  "seen_at": "2027-01-02T02:19:35Z",
+  "kind": "statistical",
+  "severity": "warning",
+  "metric": "price.price_usd",
+  "message": "SOL price is 2.6 standard deviations below its recent mean (58.16 vs 59.876)",
+  "value": 58.16,
+  "baseline_mean": 59.876,
+  "z_score": -2.64
+ },
+ {
+  "seen_at": "2027-01-02T02:19:35Z",
   "kind": "rule",
   "severity": "warning",
   "metric": "sources.solana_com",

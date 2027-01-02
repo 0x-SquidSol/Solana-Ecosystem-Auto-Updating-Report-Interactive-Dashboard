@@ -1,12 +1,5 @@
 [
  {
-  "seen_at": "2026-12-19T06:57:14Z",
-  "kind": "rule",
-  "severity": "warning",
-  "metric": "sources.solana_com",
-  "message": "data source 'solana_com' failed this run"
- },
- {
   "seen_at": "2026-12-19T12:54:23Z",
   "kind": "rule",
   "severity": "warning",
@@ -487,6 +480,23 @@
  },
  {
   "seen_at": "2027-01-02T02:19:35Z",
+  "kind": "rule",
+  "severity": "warning",
+  "metric": "sources.solana_com",
+  "message": "data source 'solana_com' failed this run"
+ },
+ {
+  "seen_at": "2027-01-02T09:25:13Z",
+  "kind": "statistical",
+  "severity": "warning",
+  "metric": "price.price_usd",
+  "message": "SOL price is 3.1 standard deviations below its recent mean (57.61 vs 59.8148)",
+  "value": 57.61,
+  "baseline_mean": 59.8148,
+  "z_score": -3.09
+ },
+ {
+  "seen_at": "2027-01-02T09:25:13Z",
   "kind": "rule",
   "severity": "warning",
   "metric": "sources.solana_com",
